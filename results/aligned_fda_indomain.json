@@ -1,0 +1,53 @@
+{
+ "model": "ZeroG",
+ "dataset": "Cora",
+ "K": 20,
+ "lambda": 0.5,
+ "steps": 200,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "clean_acc": 0.6359,
+ "n_correct": 1315,
+ "rows": [
+  {
+   "frac": 0.5,
+   "eps": 0.6719,
+   "ce": 0.7463,
+   "ce_sd": 0.0004,
+   "centroid": 0.3805,
+   "centroid_sd": 0.0004,
+   "fda": 0.2314,
+   "fda_sd": 0.0016,
+   "fda_minus_centroid": -0.1491,
+   "fda_minus_ce": -0.5149
+  },
+  {
+   "frac": 1.0,
+   "eps": 1.3439,
+   "ce": 0.9726,
+   "ce_sd": 0.0,
+   "centroid": 0.6913,
+   "centroid_sd": 0.0006,
+   "fda": 0.5556,
+   "fda_sd": 0.0019,
+   "fda_minus_centroid": -0.1357,
+   "fda_minus_ce": -0.417
+  },
+  {
+   "frac": 2.0,
+   "eps": 2.6878,
+   "ce": 1.0,
+   "ce_sd": 0.0,
+   "centroid": 0.911,
+   "centroid_sd": 0.0,
+   "fda": 0.78,
+   "fda_sd": 0.0025,
+   "fda_minus_centroid": -0.131,
+   "fda_minus_ce": -0.22
+  }
+ ],
+ "verdict": "Aligned-FDA does not beat targeted-PGD-centroid: reduces in practice"
+}

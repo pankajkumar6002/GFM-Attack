@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "purpose": "clean hold-out FPR for the alignment-layer density detector",
+    "protocol": "FIT/CAL/TEST three-way clean split; Mahalanobis fit on FIT, threshold calibrated on CAL at target FPR, realized FPR + TPR measured on disjoint TEST clean/attacked; mean +/- std over clean-split seeds.",
+    "mode": "smoke_synthetic",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "synthetic_low_eff_dim": {
+    "clean_acc": 0.8947,
+    "asr": 1.0,
+    "eff_dim": 3.58,
+    "n_total": 1500,
+    "n_success": 1342,
+    "auc_test_mean": 1.0,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.015,
+        "realized_fpr_std": 0.0052,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0505,
+        "realized_fpr_std": 0.0148,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.0982,
+        "realized_fpr_std": 0.0153,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      }
+    }
+  },
+  "synthetic_high_eff_dim": {
+    "clean_acc": 0.7347,
+    "asr": 0.3648,
+    "eff_dim": 51.37,
+    "n_total": 1500,
+    "n_success": 402,
+    "auc_test_mean": 0.4972,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.0141,
+        "realized_fpr_std": 0.0054,
+        "tpr_mean": 0.0121,
+        "tpr_std": 0.0038
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0464,
+        "realized_fpr_std": 0.0167,
+        "tpr_mean": 0.0501,
+        "tpr_std": 0.0154
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.1006,
+        "realized_fpr_std": 0.021,
+        "tpr_mean": 0.0982,
+        "tpr_std": 0.014
+      }
+    }
+  }
+}

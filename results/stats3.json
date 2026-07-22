@@ -1,0 +1,338 @@
+{
+ "realizable_set": {
+  "n_no_link": 21,
+  "n_with_link": 23,
+  "excluded": "GFT (codebook rep-space); ZeroG Cora & OFA Cora (no input-space number)",
+  "cells": [
+   {
+    "model": "AnyGraph",
+    "dataset": "CS",
+    "headroom": 0.8102394533208367,
+    "asr": 0.11457186963764292,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "AnyGraph",
+    "dataset": "Citeseer",
+    "headroom": 0.7943315655820873,
+    "asr": 0.2774349382752326,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "AnyGraph",
+    "dataset": "Cora",
+    "headroom": 0.8209983834043987,
+    "asr": 0.3993489545477373,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "AnyGraph",
+    "dataset": "PubMed",
+    "headroom": 0.7574776794009382,
+    "asr": 0.17373348470269356,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Amazon-Computers",
+    "headroom": 0.7362,
+    "asr": 0.6914666666666666,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Amazon-Photo",
+    "headroom": 0.7859999999999999,
+    "asr": 0.6107666666666667,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Citeseer",
+    "headroom": 0.5173333333333334,
+    "asr": 0.9211,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Cora",
+    "headroom": 0.6497095238095238,
+    "asr": 0.898,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Cornell",
+    "headroom": 0.4576333333333334,
+    "asr": 0.7133333333333334,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "PubMed",
+    "headroom": 0.4296666666666667,
+    "asr": 0.983,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Texas",
+    "headroom": 0.5387666666666666,
+    "asr": 0.42860000000000004,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "WikiCS",
+    "headroom": 0.6523666666666665,
+    "asr": 0.9815333333333335,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "GraphAny",
+    "dataset": "Wisconsin",
+    "headroom": 0.43396666666666667,
+    "asr": 0.6445666666666666,
+    "carrier": "feature-Linf",
+    "metric": "accuracy"
+   },
+   {
+    "model": "OFA",
+    "dataset": "Pubmed",
+    "headroom": 0.13066666324933374,
+    "asr": 0.6298,
+    "carrier": "classtext-hotflip",
+    "metric": "accuracy"
+   },
+   {
+    "model": "OpenGraph",
+    "dataset": "Citeseer",
+    "headroom": 0.43708835860093453,
+    "asr": 0.2602829751479729,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "OpenGraph",
+    "dataset": "Cora",
+    "headroom": 0.6070528940643583,
+    "asr": 0.2472491248892033,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "OpenGraph",
+    "dataset": "PubMed",
+    "headroom": 0.32853942368969774,
+    "asr": 0.30373036585804847,
+    "carrier": "spectral-edge",
+    "metric": "accuracy"
+   },
+   {
+    "model": "ZeroG",
+    "dataset": "Citeseer",
+    "headroom": 0.10350000858306888,
+    "asr": 0.6929,
+    "carrier": "classtext-hotflip",
+    "metric": "accuracy"
+   },
+   {
+    "model": "ZeroG",
+    "dataset": "Pubmed",
+    "headroom": 0.42233333985010785,
+    "asr": 0.5718,
+    "carrier": "classtext-hotflip",
+    "metric": "accuracy"
+   },
+   {
+    "model": "ZeroG",
+    "dataset": "instagram",
+    "headroom": -0.0481666624546051,
+    "asr": 0.0,
+    "carrier": "classtext-hotflip",
+    "metric": "accuracy"
+   },
+   {
+    "model": "ZeroG",
+    "dataset": "reddit",
+    "headroom": 0.02949998776117957,
+    "asr": 0.0,
+    "carrier": "classtext-hotflip",
+    "metric": "accuracy"
+   },
+   {
+    "model": "AnyGraph",
+    "dataset": "p2p-Gnutella06",
+    "headroom": 0.0,
+    "asr": 0.4290424570912377,
+    "carrier": "spectral-edge",
+    "metric": "recall@20"
+   },
+   {
+    "model": "AnyGraph",
+    "dataset": "products_home",
+    "headroom": 0.0,
+    "asr": 0.4790669802190841,
+    "carrier": "spectral-edge",
+    "metric": "recall@20"
+   }
+  ]
+ },
+ "pooled_spearman_realizable": {
+  "no_link": {
+   "N": 21,
+   "spearman": 0.005846054221936677,
+   "p": 0.9799356138860673,
+   "boot_ci": [
+    -0.49934644783597937,
+    0.4826491596068986
+   ],
+   "frac_neg": 0.4902
+  },
+  "with_link": {
+   "N": 23,
+   "spearman": 0.017795353435491844,
+   "p": 0.9357678107223066,
+   "boot_ci": [
+    -0.4351298861758992,
+    0.4578036730246509
+   ],
+   "frac_neg": 0.4641
+  },
+  "old_mixed_set": {
+   "N": 29,
+   "spearman": -0.528
+  }
+ },
+ "within_model_realizable": {
+  "AnyGraph": {
+   "n": 4,
+   "spearman": 0.39999999999999997,
+   "p": 0.6
+  },
+  "GraphAny": {
+   "n": 9,
+   "spearman": -0.33333333333333337,
+   "p": 0.38071318167686347
+  },
+  "OFA": {
+   "n": 1,
+   "spearman": null
+  },
+  "OpenGraph": {
+   "n": 3,
+   "spearman": -1.0,
+   "p": 0.0
+  },
+  "ZeroG": {
+   "n": 4,
+   "spearman": 0.7378647873726218,
+   "p": 0.2621352126273781
+  }
+ },
+ "powered_within_model_permutation": {
+  "statistic": "pooled within-model rank correlation",
+  "models_used": [
+   "AnyGraph",
+   "GraphAny",
+   "OpenGraph",
+   "ZeroG"
+  ],
+  "observed": -0.22996655275194997,
+  "p_one_sided_neg": 0.2494,
+  "p_two_sided": 0.4969,
+  "null_mean": -0.0022076789064187194,
+  "null_sd": 0.3066375307432136,
+  "B": 10000,
+  "with_link_cells": {
+   "observed": -0.3392857142857143,
+   "p_one_sided_neg": 0.1118
+  }
+ },
+ "partial_spearman_controlling_kappa": {
+  "no_link": {
+   "N": 21,
+   "partial": 0.14483549091004044,
+   "boot_ci": [
+    -0.7515454854274821,
+    0.5818438310908114
+   ],
+   "frac_neg": 0.3421,
+   "asr_head": 0.005846054221936677,
+   "asr_kappa": 0.7417993246057428,
+   "head_kappa": -0.12207792207792208
+  },
+  "with_link": {
+   "N": 23,
+   "partial": 0.16209989719039378,
+   "boot_ci": [
+    -0.5965256092088261,
+    0.5117209036849509
+   ]
+  },
+  "old_mixed_set_partial": -0.6,
+  "caveat": "ZeroG/OFA kappa is the emb-L2 rep-space carrier gain, not the class-text gain (not separately measured)."
+ },
+ "per_model_kappa": {
+  "AnyGraph": {
+   "kappa_median": 2.5475088040267293,
+   "kappa_mean": 2.6682654964611108,
+   "mean_realiz_asr": 0.31219978074560467,
+   "mean_headroom": 0.5305078469513769,
+   "n_cells": 6,
+   "carrier": "spectral-edge"
+  },
+  "GraphAny": {
+   "kappa_median": 7.133333333333333,
+   "kappa_mean": 7.520237037037036,
+   "mean_realiz_asr": 0.7635962962962963,
+   "mean_headroom": 0.5779603174603175,
+   "n_cells": 9,
+   "carrier": "feature-Linf"
+  },
+  "OFA": {
+   "kappa_median": 5.248485330623163,
+   "kappa_mean": 5.248485330623163,
+   "mean_realiz_asr": 0.6298,
+   "mean_headroom": 0.13066666324933374,
+   "n_cells": 1,
+   "carrier": "classtext-hotflip"
+  },
+  "OpenGraph": {
+   "kappa_median": 0.3261875534045636,
+   "kappa_mean": 0.13443167898546626,
+   "mean_realiz_asr": 0.2704208219650749,
+   "mean_headroom": 0.4575602254516635,
+   "n_cells": 3,
+   "carrier": "spectral-edge"
+  },
+  "ZeroG": {
+   "kappa_median": 5.850646482461064,
+   "kappa_mean": 5.4007583839171724,
+   "mean_realiz_asr": 0.316175,
+   "mean_headroom": 0.1267916684349378,
+   "n_cells": 4,
+   "carrier": "classtext-hotflip"
+  }
+ },
+ "asr_kappa_headroom_between_model": {
+  "n_models": 5,
+  "spearman_asr_kappa": 0.8999999999999998,
+  "p_asr_kappa": 0.03738607346849874,
+  "spearman_asr_headroom": 0.19999999999999998,
+  "p_asr_headroom": 0.747060078104662,
+  "units_caveat": "kappa units differ across carriers (edge-frac / feat-Linf-eps / emb-L2); cross-model kappa is unit-mixed."
+ }
+}

@@ -1,0 +1,260 @@
+{
+  "OpenGraph/cora": {
+    "dataset": "cora",
+    "class_num": 7,
+    "token_dim": 1024,
+    "rep_norm": 52.351,
+    "n_test": 1000,
+    "n_train": 1708,
+    "n_seeds": 3,
+    "fracs": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "decoder": {
+      "clean_acc": 0.748,
+      "collapse_frac": 0.151,
+      "source": "results/repspace_extra.json (3 seeds, published)",
+      "note": "real pretrained GraphTransformer + class-node scoring, same clean token E, same directed rep-space PGD"
+    },
+    "linear": {
+      "clean_acc": 0.7613,
+      "collapse_frac": 0.0391,
+      "rows": [
+        {
+          "frac": 0.02,
+          "asr": 0.1896,
+          "asr_sd": 0.0015,
+          "rand_asr": -0.0
+        },
+        {
+          "frac": 0.05,
+          "asr": 0.6769,
+          "asr_sd": 0.0033,
+          "rand_asr": 0.0013
+        },
+        {
+          "frac": 0.1,
+          "asr": 0.9497,
+          "asr_sd": 0.0043,
+          "rand_asr": 0.0044
+        },
+        {
+          "frac": 0.2,
+          "asr": 0.9842,
+          "asr_sd": 0.0011,
+          "rand_asr": 0.0158
+        },
+        {
+          "frac": 0.4,
+          "asr": 0.9856,
+          "asr_sd": 0.0,
+          "rand_asr": 0.067
+        },
+        {
+          "frac": 0.8,
+          "asr": 0.9873,
+          "asr_sd": 0.0006,
+          "rand_asr": 0.1419
+        },
+        {
+          "frac": 1.6,
+          "asr": 0.9899,
+          "asr_sd": 0.0006,
+          "rand_asr": 0.1419
+        }
+      ]
+    },
+    "mlp": {
+      "clean_acc": 0.8317,
+      "collapse_frac": 0.0865,
+      "rows": [
+        {
+          "frac": 0.02,
+          "asr": 0.0457,
+          "asr_sd": 0.0074,
+          "rand_asr": 0.0012
+        },
+        {
+          "frac": 0.05,
+          "asr": 0.219,
+          "asr_sd": 0.0575,
+          "rand_asr": 0.0016
+        },
+        {
+          "frac": 0.1,
+          "asr": 0.6039,
+          "asr_sd": 0.0992,
+          "rand_asr": 0.0016
+        },
+        {
+          "frac": 0.2,
+          "asr": 0.8954,
+          "asr_sd": 0.0137,
+          "rand_asr": 0.002
+        },
+        {
+          "frac": 0.4,
+          "asr": 0.917,
+          "asr_sd": 0.0158,
+          "rand_asr": 0.0056
+        },
+        {
+          "frac": 0.8,
+          "asr": 0.925,
+          "asr_sd": 0.0121,
+          "rand_asr": 0.0237
+        },
+        {
+          "frac": 1.6,
+          "asr": 0.9298,
+          "asr_sd": 0.0096,
+          "rand_asr": 0.0237
+        }
+      ]
+    }
+  },
+  "OpenGraph/citeseer": {
+    "dataset": "citeseer",
+    "class_num": 6,
+    "token_dim": 1024,
+    "rep_norm": 69.198,
+    "n_test": 1000,
+    "n_train": 2327,
+    "n_seeds": 3,
+    "fracs": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "decoder": {
+      "clean_acc": 0.607,
+      "collapse_frac": 0.091,
+      "source": "results/repspace_extra.json (3 seeds, published)",
+      "note": "real pretrained GraphTransformer + class-node scoring, same clean token E, same directed rep-space PGD"
+    },
+    "linear": {
+      "clean_acc": 0.68,
+      "collapse_frac": 0.028,
+      "rows": [
+        {
+          "frac": 0.02,
+          "asr": 0.3897,
+          "asr_sd": 0.0092,
+          "rand_asr": 0.0049
+        },
+        {
+          "frac": 0.05,
+          "asr": 0.8044,
+          "asr_sd": 0.0082,
+          "rand_asr": 0.0049
+        },
+        {
+          "frac": 0.1,
+          "asr": 0.8936,
+          "asr_sd": 0.0012,
+          "rand_asr": 0.0147
+        },
+        {
+          "frac": 0.2,
+          "asr": 0.8995,
+          "asr_sd": 0.0047,
+          "rand_asr": 0.0309
+        },
+        {
+          "frac": 0.4,
+          "asr": 0.9069,
+          "asr_sd": 0.0044,
+          "rand_asr": 0.0902
+        },
+        {
+          "frac": 0.8,
+          "asr": 0.9137,
+          "asr_sd": 0.0047,
+          "rand_asr": 0.1162
+        },
+        {
+          "frac": 1.6,
+          "asr": 0.9226,
+          "asr_sd": 0.0041,
+          "rand_asr": 0.1162
+        }
+      ]
+    },
+    "mlp": {
+      "clean_acc": 0.714,
+      "collapse_frac": 0.0484,
+      "rows": [
+        {
+          "frac": 0.02,
+          "asr": 0.1321,
+          "asr_sd": 0.0104,
+          "rand_asr": -0.0
+        },
+        {
+          "frac": 0.05,
+          "asr": 0.5201,
+          "asr_sd": 0.0117,
+          "rand_asr": 0.0047
+        },
+        {
+          "frac": 0.1,
+          "asr": 0.8287,
+          "asr_sd": 0.008,
+          "rand_asr": 0.0047
+        },
+        {
+          "frac": 0.2,
+          "asr": 0.8978,
+          "asr_sd": 0.0057,
+          "rand_asr": 0.0098
+        },
+        {
+          "frac": 0.4,
+          "asr": 0.9071,
+          "asr_sd": 0.004,
+          "rand_asr": 0.0355
+        },
+        {
+          "frac": 0.8,
+          "asr": 0.9202,
+          "asr_sd": 0.0039,
+          "rand_asr": 0.0425
+        },
+        {
+          "frac": 1.6,
+          "asr": 0.9291,
+          "asr_sd": 0.0073,
+          "rand_asr": 0.0425
+        }
+      ]
+    }
+  },
+  "_meta": {
+    "method": "Directed rep-space PGD (200-step Adam ascent on CE, per-node L2 budget = frac*mean test-node token norm, projected each step, matched-norm random control) on OpenGraph's OWN clean spectral token E, read by three decoders: (a) real pretrained GraphTransformer + class-node scoring (10-pass eval, 4-pass craft), (b) plain linear softmax probe trained on the token, (c) 2-layer MLP (hid=256) probe trained on the token. Probes trained on real non-test nodes' clean tokens. Collapse frac = smallest frac at which ASR crosses 0.5 (linear interp). Same token, same fracs, same budget for all three.",
+    "fracs": [
+      0.02,
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "steps": 200
+  }
+}

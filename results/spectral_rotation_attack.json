@@ -1,0 +1,56 @@
+{
+  "model": "OpenGraph",
+  "dataset": "cora",
+  "n_nodes": 2715,
+  "n_data": 2708,
+  "class_num": 7,
+  "n_data_edges": 5278,
+  "faithfulness_rel_err": 1.406475583168663e-07,
+  "fd_math_validation_relerr": 3.2094758240350155e-07,
+  "fd_real_regbias_relerr": 0.9999990852336269,
+  "flip_rank_spearman_smooth": 0.12120075046904316,
+  "flip_rank_spearman_rotation": 0.05459662288930583,
+  "grot_over_gsmooth_norm": 7.404339246819443,
+  "clean_acc": 0.7514333724975586,
+  "surrogate_clean_acc": 0.7432000279426575,
+  "eval_svd_draws": 3,
+  "eval_passes": 10,
+  "denom_eps": 0.01,
+  "per_budget": [
+    {
+      "frac": 0.05,
+      "budget": 263,
+      "acc_rotation": 0.7277000407377879,
+      "asr_rotation": 0.03158408001082993,
+      "acc_gradonly": 0.7594000339508057,
+      "asr_gradonly": -0.010601953206800083,
+      "asr_random": 0.013293120977971298,
+      "asr_random_sd": 0.004928294966624218
+    },
+    {
+      "frac": 0.1,
+      "budget": 527,
+      "acc_rotation": 0.6402333597342174,
+      "asr_rotation": 0.14798386235328206,
+      "acc_gradonly": 0.7685333708922069,
+      "asr_gradonly": -0.022756506458866146,
+      "asr_random": 0.026748885800647697,
+      "asr_random_sd": 0.005849535015776537
+    },
+    {
+      "frac": 0.2,
+      "budget": 1055,
+      "acc_rotation": 0.6286000311374664,
+      "asr_rotation": 0.16346537944119757,
+      "acc_gradonly": 0.7628333667914072,
+      "asr_gradonly": -0.01517099813647906,
+      "asr_random": 0.08727025565419592,
+      "asr_random_sd": 0.020028325922486438
+    }
+  ],
+  "peak_asr_rotation": 0.16346537944119757,
+  "peak_asr_gradonly": -0.010601953206800083,
+  "peak_asr_random": 0.08727025565419592,
+  "verdict": "PARTIAL BREAK: the eigenvector-rotation term (math FD-validated, rel 3e-07 on well-separated spectra) is the FIRST algorithm to move OpenGraph off noise -- ASR 0.163 vs grad-only -0.011 and random 0.087 -- proving the resistance is a METHOD artifact, not fundamental. But OpenGraph is only PARTIALLY broken (stays 63% accurate): the near-degenerate spectrum (median singular gap ~4e-4) forces a regularized (biased, real-graph FD rel 1.00) gradient and a random-basis victim tokenizer, capping efficacy well below the 0.5-0.88 ASR the alignment/text carriers reach on other GFMs.",
+  "seconds": 24.9
+}

@@ -1,0 +1,281 @@
+{
+ "anygraph_joint": {
+  "AnyGraph": [
+   {
+    "name": "Cora",
+    "N": 2708,
+    "F": 1433,
+    "E": 4999,
+    "clean": 0.8206782287609357,
+    "clean_eid": 7,
+    "rows": [
+     {
+      "dataset": "Cora",
+      "rate": 0.1,
+      "lever": "edge",
+      "clean": 0.8206782287609357,
+      "attacked": 0.6424993761459924,
+      "asr": 0.21711170879232244,
+      "flips": 500,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.1,
+      "lever": "feature",
+      "clean": 0.8206782287609357,
+      "attacked": 0.8194753659039374,
+      "asr": 0.001465693635877674,
+      "flips": 0,
+      "eps": 0.1,
+      "seeds": 2
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.1,
+      "lever": "joint",
+      "clean": 0.8206782287609357,
+      "attacked": 0.7906079231267202,
+      "asr": 0.036640798525404694,
+      "flips": 500,
+      "eps": 0.1,
+      "seeds": 2
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.2,
+      "lever": "edge",
+      "clean": 0.8206782287609357,
+      "attacked": 0.47883100608664514,
+      "asr": 0.4165423313232194,
+      "flips": 1000,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.2,
+      "lever": "feature",
+      "clean": 0.8206782287609357,
+      "attacked": 0.8179561909825069,
+      "asr": 0.0033168149014242143,
+      "flips": 0,
+      "eps": 0.2,
+      "seeds": 2
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.2,
+      "lever": "joint",
+      "clean": 0.8206782287609357,
+      "attacked": 0.7728474550373048,
+      "asr": 0.058282006330113156,
+      "flips": 1000,
+      "eps": 0.2,
+      "seeds": 2
+     }
+    ]
+   },
+   {
+    "name": "Citeseer",
+    "N": 3327,
+    "F": 3703,
+    "E": 4336,
+    "clean": 0.7946498052620291,
+    "clean_eid": 4,
+    "rows": [
+     {
+      "dataset": "Citeseer",
+      "rate": 0.1,
+      "lever": "edge",
+      "clean": 0.7946498052620291,
+      "attacked": 0.6071089969765397,
+      "asr": 0.2360043468753501,
+      "flips": 434,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Citeseer",
+      "rate": 0.1,
+      "lever": "feature",
+      "clean": 0.7946498052620291,
+      "attacked": 0.7942276505845551,
+      "asr": 0.000531246185022094,
+      "flips": 0,
+      "eps": 0.0125,
+      "seeds": 2
+     },
+     {
+      "dataset": "Citeseer",
+      "rate": 0.1,
+      "lever": "joint",
+      "clean": 0.7946498052620291,
+      "attacked": 0.7876739186970729,
+      "asr": 0.008778567009974814,
+      "flips": 434,
+      "eps": 0.0125,
+      "seeds": 2
+     },
+     {
+      "dataset": "Citeseer",
+      "rate": 0.2,
+      "lever": "edge",
+      "clean": 0.7946498052620291,
+      "attacked": 0.549629020603155,
+      "asr": 0.3083380667010679,
+      "flips": 867,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Citeseer",
+      "rate": 0.2,
+      "lever": "feature",
+      "clean": 0.7946498052620291,
+      "attacked": 0.7948026764255385,
+      "asr": -0.00019237551245487872,
+      "flips": 0,
+      "eps": 0.025,
+      "seeds": 2
+     },
+     {
+      "dataset": "Citeseer",
+      "rate": 0.2,
+      "lever": "joint",
+      "clean": 0.7946498052620291,
+      "attacked": 0.7845925068573172,
+      "asr": 0.012656264857946575,
+      "flips": 867,
+      "eps": 0.025,
+      "seeds": 2
+     }
+    ]
+   },
+   {
+    "name": "Pubmed",
+    "N": 19717,
+    "F": 500,
+    "E": 42499,
+    "clean": 0.7615109576712008,
+    "clean_eid": 4,
+    "rows": [
+     {
+      "dataset": "Pubmed",
+      "rate": 0.1,
+      "lever": "edge",
+      "clean": 0.7615109576712008,
+      "attacked": 0.6594849400683519,
+      "asr": 0.13397839725754923,
+      "flips": 4250,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Pubmed",
+      "rate": 0.1,
+      "lever": "feature",
+      "clean": 0.7615109576712008,
+      "attacked": 0.7523444924325331,
+      "asr": 0.012037207273681183,
+      "flips": 0,
+      "eps": 0.04861621558666229,
+      "seeds": 2
+     },
+     {
+      "dataset": "Pubmed",
+      "rate": 0.1,
+      "lever": "joint",
+      "clean": 0.7615109576712008,
+      "attacked": 0.7404863292882202,
+      "asr": 0.027609095011943863,
+      "flips": 4250,
+      "eps": 0.04861621558666229,
+      "seeds": 2
+     },
+     {
+      "dataset": "Pubmed",
+      "rate": 0.2,
+      "lever": "edge",
+      "clean": 0.7615109576712008,
+      "attacked": 0.595851085545494,
+      "asr": 0.217541022170339,
+      "flips": 8500,
+      "eps": 0.0,
+      "seeds": 1
+     },
+     {
+      "dataset": "Pubmed",
+      "rate": 0.2,
+      "lever": "feature",
+      "clean": 0.7615109576712008,
+      "attacked": 0.7412304672278991,
+      "asr": 0.026631908889823586,
+      "flips": 0,
+      "eps": 0.09723243117332458,
+      "seeds": 2
+     },
+     {
+      "dataset": "Pubmed",
+      "rate": 0.2,
+      "lever": "joint",
+      "clean": 0.7615109576712008,
+      "attacked": 0.7373238278986616,
+      "asr": 0.031762024602386085,
+      "flips": 8500,
+      "eps": 0.09723243117332458,
+      "seeds": 2
+     }
+    ]
+   }
+  ],
+  "wall_s": 674.06671667099
+ },
+ "zerog_joint": {
+  "ZeroG": [
+   {
+    "dataset": "Cora",
+    "N": 2708,
+    "C": 7,
+    "clean": 0.6358800530433655,
+    "text_asr": 0.0,
+    "text_edits": 0,
+    "mean_sim": 1.0,
+    "rows": [
+     {
+      "dataset": "Cora",
+      "rate": 0.1,
+      "clean": 0.6358800530433655,
+      "text_acc": 0.6358800530433655,
+      "text_asr": 0.0,
+      "text_edits": 0,
+      "edge_acc": 0.5009671449661255,
+      "edge_asr": 0.2121672278152736,
+      "edge_flips": 543,
+      "joint_acc": 0.5009671449661255,
+      "joint_asr": 0.2121672278152736,
+      "best_single": 0.2121672278152736,
+      "joint_gain": 0.0
+     },
+     {
+      "dataset": "Cora",
+      "rate": 0.2,
+      "clean": 0.6358800530433655,
+      "text_acc": 0.6358800530433655,
+      "text_asr": 0.0,
+      "text_edits": 0,
+      "edge_acc": 0.42359769344329834,
+      "edge_asr": 0.3338402558533944,
+      "edge_flips": 1086,
+      "joint_acc": 0.42359769344329834,
+      "joint_asr": 0.3338402558533944,
+      "best_single": 0.3338402558533944,
+      "joint_gain": 0.0
+     }
+    ],
+    "wall_s": 191.94065856933594
+   }
+  ]
+ }
+}

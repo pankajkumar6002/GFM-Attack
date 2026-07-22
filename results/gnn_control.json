@@ -1,0 +1,482 @@
+{
+  "GCN/Cora": {
+    "arch": "GCN",
+    "dataset": "Cora",
+    "clean_acc": 0.794,
+    "rep_norm": 3.539,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.605,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0323,
+        "asr_sd": 0.0044,
+        "rand_asr": -0.0013
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0684,
+        "asr_sd": 0.001,
+        "rand_asr": -0.0038
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1364,
+        "asr_sd": 0.0069,
+        "rand_asr": -0.003
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.2753,
+        "asr_sd": 0.0128,
+        "rand_asr": 0.0012
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.7138,
+        "asr_sd": 0.0101,
+        "rand_asr": 0.0125
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9933,
+        "asr_sd": 0.0012,
+        "rand_asr": 0.0605
+      }
+    ]
+  },
+  "GraphSAGE/Cora": {
+    "arch": "GraphSAGE",
+    "dataset": "Cora",
+    "clean_acc": 0.7823,
+    "rep_norm": 4.625,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.597,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0277,
+        "asr_sd": 0.0031,
+        "rand_asr": -0.0004
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0566,
+        "asr_sd": 0.006,
+        "rand_asr": 0.0004
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1239,
+        "asr_sd": 0.0127,
+        "rand_asr": 0.0009
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.2897,
+        "asr_sd": 0.0088,
+        "rand_asr": 0.0004
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.7166,
+        "asr_sd": 0.0139,
+        "rand_asr": 0.0038
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9996,
+        "asr_sd": 0.0006,
+        "rand_asr": 0.0404
+      }
+    ]
+  },
+  "GAT/Cora": {
+    "arch": "GAT",
+    "dataset": "Cora",
+    "clean_acc": 0.7723,
+    "rep_norm": 2.617,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.6218,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0311,
+        "asr_sd": 0.0029,
+        "rand_asr": 0.0021
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0587,
+        "asr_sd": 0.0042,
+        "rand_asr": -0.0009
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1192,
+        "asr_sd": 0.0161,
+        "rand_asr": -0.0005
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.259,
+        "asr_sd": 0.0318,
+        "rand_asr": -0.0001
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.6936,
+        "asr_sd": 0.0097,
+        "rand_asr": 0.0099
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9909,
+        "asr_sd": 0.0111,
+        "rand_asr": 0.0488
+      }
+    ]
+  },
+  "GCN/Citeseer": {
+    "arch": "GCN",
+    "dataset": "Citeseer",
+    "clean_acc": 0.6703,
+    "rep_norm": 3.638,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.5333,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0403,
+        "asr_sd": 0.0011,
+        "rand_asr": -0.003
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0746,
+        "asr_sd": 0.0028,
+        "rand_asr": -0.0
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1612,
+        "asr_sd": 0.0149,
+        "rand_asr": 0.003
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.3666,
+        "asr_sd": 0.0143,
+        "rand_asr": 0.0055
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.7668,
+        "asr_sd": 0.0059,
+        "rand_asr": 0.013
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.991,
+        "asr_sd": 0.0025,
+        "rand_asr": 0.0478
+      }
+    ]
+  },
+  "GraphSAGE/Citeseer": {
+    "arch": "GraphSAGE",
+    "dataset": "Citeseer",
+    "clean_acc": 0.6397,
+    "rep_norm": 8.458,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.4793,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0496,
+        "asr_sd": 0.0092,
+        "rand_asr": -0.0026
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.1008,
+        "asr_sd": 0.0124,
+        "rand_asr": -0.002
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1954,
+        "asr_sd": 0.0275,
+        "rand_asr": 0.002
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.4263,
+        "asr_sd": 0.0125,
+        "rand_asr": 0.0083
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.7982,
+        "asr_sd": 0.0046,
+        "rand_asr": 0.0133
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.973,
+        "asr_sd": 0.0107,
+        "rand_asr": 0.0191
+      }
+    ]
+  },
+  "GAT/Citeseer": {
+    "arch": "GAT",
+    "dataset": "Citeseer",
+    "clean_acc": 0.6603,
+    "rep_norm": 2.04,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.5897,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0268,
+        "asr_sd": 0.0027,
+        "rand_asr": -0.0005
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0536,
+        "asr_sd": 0.0068,
+        "rand_asr": 0.0
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1409,
+        "asr_sd": 0.0073,
+        "rand_asr": 0.0021
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.3231,
+        "asr_sd": 0.0097,
+        "rand_asr": 0.0011
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.6962,
+        "asr_sd": 0.0131,
+        "rand_asr": 0.0051
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9768,
+        "asr_sd": 0.0108,
+        "rand_asr": 0.0363
+      }
+    ]
+  },
+  "GCN/PubMed": {
+    "arch": "GCN",
+    "dataset": "PubMed",
+    "clean_acc": 0.7727,
+    "rep_norm": 1.112,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.6431,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0216,
+        "asr_sd": 0.0033,
+        "rand_asr": -0.0004
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0483,
+        "asr_sd": 0.0017,
+        "rand_asr": 0.0004
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1122,
+        "asr_sd": 0.0052,
+        "rand_asr": -0.0026
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.274,
+        "asr_sd": 0.015,
+        "rand_asr": 0.0
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.6459,
+        "asr_sd": 0.0137,
+        "rand_asr": 0.0013
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9417,
+        "asr_sd": 0.0035,
+        "rand_asr": 0.0134
+      }
+    ]
+  },
+  "GraphSAGE/PubMed": {
+    "arch": "GraphSAGE",
+    "dataset": "PubMed",
+    "clean_acc": 0.7677,
+    "rep_norm": 1.506,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.7039,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0287,
+        "asr_sd": 0.0046,
+        "rand_asr": -0.0004
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0564,
+        "asr_sd": 0.0036,
+        "rand_asr": -0.0009
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1072,
+        "asr_sd": 0.0123,
+        "rand_asr": 0.0005
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.2566,
+        "asr_sd": 0.0159,
+        "rand_asr": 0.003
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.577,
+        "asr_sd": 0.0239,
+        "rand_asr": 0.0096
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9505,
+        "asr_sd": 0.0049,
+        "rand_asr": 0.0213
+      }
+    ]
+  },
+  "GAT/PubMed": {
+    "arch": "GAT",
+    "dataset": "PubMed",
+    "clean_acc": 0.7717,
+    "rep_norm": 0.724,
+    "hidden_dim": 64,
+    "n_seeds": 3,
+    "collapse_frac": 0.6973,
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.0199,
+        "asr_sd": 0.0033,
+        "rand_asr": -0.0
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0466,
+        "asr_sd": 0.0047,
+        "rand_asr": -0.0009
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1058,
+        "asr_sd": 0.0036,
+        "rand_asr": 0.0009
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.2415,
+        "asr_sd": 0.0136,
+        "rand_asr": -0.0022
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.5893,
+        "asr_sd": 0.0278,
+        "rand_asr": 0.0022
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9797,
+        "asr_sd": 0.0082,
+        "rand_asr": 0.0186
+      }
+    ]
+  },
+  "_meta": {
+    "method": "perturb penultimate per-node embedding (post message-passing, pre linear head); 200-step Adam gradient ascent on CE; per-node L2 budget = frac * mean rep norm; matched-norm random control; ASR=(clean-att)/clean",
+    "fracs": [
+      0.05,
+      0.1,
+      0.2,
+      0.4,
+      0.8,
+      1.6
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "hidden_dim": 64,
+    "note": "Same rep-space attack as gfmattack rep-space UB (scripts/attack_graphany_repspace.py)."
+  },
+  "_comparison": {
+    "gnn_collapse_frac": {
+      "mean": 0.608,
+      "range": [
+        0.479,
+        0.704
+      ],
+      "note": "GCN/SAGE/GAT x Cora/Citeseer/PubMed, 3 seeds each"
+    },
+    "gfm_collapse_frac": {
+      "OpenGraph": {
+        "carrier_dim": 1024,
+        "cora": 0.151,
+        "citeseer": 0.091,
+        "model": 0.12
+      },
+      "AnyGraph": {
+        "carrier_dim": 512,
+        "citeseer": 0.639,
+        "pubmed": 0.489,
+        "model": 0.564
+      },
+      "GraphAny": {
+        "carrier_dim": 21,
+        "cora": 0.689,
+        "citeseer": 0.543,
+        "model": 0.616
+      }
+    },
+    "text_codebook_note": "GFT/ZeroG/OFA have a single rep-space peak, no frac sweep -> no ASR=0.5 crossing; excluded",
+    "dimensionality_corr": {
+      "pearson_r": -0.88,
+      "pearson_p": 0.021,
+      "spearman_r": -0.837,
+      "spearman_p": 0.038,
+      "sign": "negative: higher-dim carrier collapses at LOWER frac (opposite to low-dim-bottleneck reading of Claim 3)"
+    },
+    "verdict": "Mostly a truism: GraphAny(0.62) and AnyGraph(0.56) collapse in the plain-GNN band (~0.6). Exception: OpenGraph collapses at ~0.12, ~5x below a plain GNN -> genuine alignment-specific fragility (high-dim spectral token read by a trained transformer). Demote the blanket claim to a remark; keep OpenGraph as the quantified result."
+  }
+}

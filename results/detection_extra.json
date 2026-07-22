@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "protocol": "50/50 ref/eval split, detector fit on clean REF reps, AUC+TPR@5%FPR on EVAL clean vs attacked; static + adaptive.",
+    "dataset": "Cora",
+    "seed": 0,
+    "device": "cpu"
+  },
+  "GraphAny": {
+    "carrier": "dist[20] continuous",
+    "clean_acc": 0.79,
+    "attack": "fusion-PGD L2",
+    "budget": 2.0,
+    "asr": 0.3671,
+    "n_eval": 500,
+    "n_success": 146,
+    "static": {
+      "mahalanobis": {
+        "auc": 0.9999,
+        "tpr_at_5fpr": 1.0,
+        "auc_success_only": 1.0,
+        "tpr_at_5fpr_success_only": 1.0
+      },
+      "knn": {
+        "auc": 0.9999,
+        "tpr_at_5fpr": 1.0,
+        "auc_success_only": 1.0,
+        "tpr_at_5fpr_success_only": 1.0
+      }
+    },
+    "adaptive_maha_sweep": [
+      {
+        "lambda": 0.0,
+        "asr": 0.3671,
+        "auc": 0.9999,
+        "auc_2sided": 0.9999,
+        "tpr_at_5fpr": 1.0
+      },
+      {
+        "lambda": 0.005,
+        "asr": 0.1165,
+        "auc": 0.3943,
+        "auc_2sided": 0.5389,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.01,
+        "asr": 0.0633,
+        "auc": 0.1194,
+        "auc_2sided": 0.6071,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.02,
+        "asr": 0.0278,
+        "auc": 0.0087,
+        "auc_2sided": 0.7272,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.05,
+        "asr": 0.0051,
+        "auc": 0.0,
+        "auc_2sided": 0.7436,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.1,
+        "asr": 0.0025,
+        "auc": 0.0,
+        "auc_2sided": 0.744,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.5,
+        "asr": 0.0025,
+        "auc": 0.0,
+        "auc_2sided": 0.744,
+        "tpr_at_5fpr": 0.0
+      }
+    ],
+    "adaptive_best_evasive": {
+      "exists": true,
+      "asr_floor": 0.1835,
+      "best_auc": 0.9999,
+      "at_asr": 0.3671,
+      "point": {
+        "lambda": 0.0,
+        "asr": 0.3671,
+        "auc": 0.9999,
+        "auc_2sided": 0.9999,
+        "tpr_at_5fpr": 1.0
+      }
+    }
+  },
+  "GFT": {
+    "carrier": "z[768] codebook",
+    "clean_acc": 0.7834,
+    "attack": "codebook-flip PGD L2",
+    "budget": 4.0,
+    "asr": 0.4728,
+    "n_eval": 1034,
+    "n_success": 439,
+    "static": {
+      "vq_residual": {
+        "auc": 0.8588,
+        "tpr_at_5fpr": 0.6015,
+        "auc_success_only": 0.81,
+        "tpr_at_5fpr_success_only": 0.5399
+      },
+      "assignment_margin": {
+        "auc": 0.906,
+        "tpr_at_5fpr": 0.4516,
+        "auc_success_only": 0.889,
+        "tpr_at_5fpr_success_only": 0.3736
+      },
+      "mahalanobis_z": {
+        "auc": 1.0,
+        "tpr_at_5fpr": 1.0,
+        "auc_success_only": 1.0,
+        "tpr_at_5fpr_success_only": 1.0
+      }
+    },
+    "adaptive_deepflip_sweep": [
+      {
+        "deep_w": 0.0,
+        "asr": 0.4728,
+        "residual_auc": 0.8588,
+        "margin_auc": 0.906,
+        "maha_z_auc": 1.0,
+        "residual_tpr5": 0.6015
+      },
+      {
+        "deep_w": 0.5,
+        "asr": 0.5654,
+        "residual_auc": 0.1212,
+        "margin_auc": 0.1554,
+        "maha_z_auc": 1.0,
+        "residual_tpr5": 0.0513
+      },
+      {
+        "deep_w": 1.0,
+        "asr": 0.5728,
+        "residual_auc": 0.1055,
+        "margin_auc": 0.1344,
+        "maha_z_auc": 1.0,
+        "residual_tpr5": 0.0406
+      },
+      {
+        "deep_w": 3.0,
+        "asr": 0.5765,
+        "residual_auc": 0.1013,
+        "margin_auc": 0.1271,
+        "maha_z_auc": 1.0,
+        "residual_tpr5": 0.0358
+      }
+    ],
+    "adaptive_vs_maha_z_sweep": [
+      {
+        "lambda": 0.0,
+        "asr": 0.4728,
+        "maha_z_auc": 1.0,
+        "maha_z_auc_2sided": 1.0
+      },
+      {
+        "lambda": 0.05,
+        "asr": 0.5741,
+        "maha_z_auc": 0.0,
+        "maha_z_auc_2sided": 0.8773
+      },
+      {
+        "lambda": 0.2,
+        "asr": 0.3556,
+        "maha_z_auc": 0.0,
+        "maha_z_auc_2sided": 0.8792
+      },
+      {
+        "lambda": 1.0,
+        "asr": 0.2235,
+        "maha_z_auc": 0.0,
+        "maha_z_auc_2sided": 0.8802
+      },
+      {
+        "lambda": 5.0,
+        "asr": 0.1716,
+        "maha_z_auc": 0.0,
+        "maha_z_auc_2sided": 0.8804
+      }
+    ],
+    "adaptive_best_evasive_maha_z": {
+      "exists": true,
+      "asr_floor": 0.2364,
+      "best_auc": 0.8773,
+      "at_asr": 0.5741,
+      "point": {
+        "lambda": 0.05,
+        "asr": 0.5741,
+        "maha_z_auc": 0.0,
+        "maha_z_auc_2sided": 0.8773
+      }
+    }
+  },
+  "ZeroG": {
+    "carrier": "node[768] text",
+    "clean_acc": 0.4671,
+    "attack": "node-emb PGD L2",
+    "budget_frac": 0.2,
+    "budget_l2": 2.9613,
+    "asr": 0.6542,
+    "n_eval": 1034,
+    "n_success": 316,
+    "static": {
+      "class_mahalanobis": {
+        "auc": 0.6569,
+        "tpr_at_5fpr": 0.0774,
+        "auc_success_only": 0.6494,
+        "tpr_at_5fpr_success_only": 0.0886
+      },
+      "global_mahalanobis": {
+        "auc": 0.6187,
+        "tpr_at_5fpr": 0.0716,
+        "auc_success_only": 0.6098,
+        "tpr_at_5fpr_success_only": 0.0728
+      },
+      "knn": {
+        "auc": 0.5347,
+        "tpr_at_5fpr": 0.0561,
+        "auc_success_only": 0.5309,
+        "tpr_at_5fpr_success_only": 0.057
+      }
+    },
+    "adaptive_classmaha_sweep": [
+      {
+        "lambda": 0.0,
+        "asr": 0.6542,
+        "auc": 0.6569,
+        "auc_2sided": 0.5107,
+        "tpr_at_5fpr": 0.0774
+      },
+      {
+        "lambda": 0.005,
+        "asr": 0.0932,
+        "auc": 0.008,
+        "auc_2sided": 0.918,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.01,
+        "asr": 0.0538,
+        "auc": 0.0079,
+        "auc_2sided": 0.9182,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.02,
+        "asr": 0.0228,
+        "auc": 0.0079,
+        "auc_2sided": 0.9181,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.05,
+        "asr": 0.0124,
+        "auc": 0.008,
+        "auc_2sided": 0.9182,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 0.2,
+        "asr": 0.0041,
+        "auc": 0.008,
+        "auc_2sided": 0.9181,
+        "tpr_at_5fpr": 0.0
+      },
+      {
+        "lambda": 1.0,
+        "asr": -0.0041,
+        "auc": 0.008,
+        "auc_2sided": 0.9181,
+        "tpr_at_5fpr": 0.0
+      }
+    ],
+    "adaptive_best_evasive": {
+      "exists": true,
+      "asr_floor": 0.3271,
+      "best_auc": 0.5107,
+      "at_asr": 0.6542,
+      "point": {
+        "lambda": 0.0,
+        "asr": 0.6542,
+        "auc": 0.6569,
+        "auc_2sided": 0.5107,
+        "tpr_at_5fpr": 0.0774
+      }
+    }
+  }
+}

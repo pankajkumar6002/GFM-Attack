@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "purpose": "REAL OFA cells for the decoder-Lipschitz collapse law (fig:predobs). Text-space cosine stand-in decoder (OFA trained RGCN not run; same caveat as ZeroG and the paper's OFA note).",
+    "frac_pred": "margin/(L*rep_norm), L = mean per-node cosine-head Jacobian spectral norm",
+    "collapse": "smallest rep-space budget frac with ASR>=0.5 on the cosine head"
+  },
+  "cells": [
+    {
+      "label": "OFA/Cora",
+      "model": "OFA",
+      "dataset": "Cora",
+      "is_gfm": true,
+      "L": 1.9254,
+      "margin": 0.098,
+      "rep_norm": 1.0,
+      "frac_pred": 0.0509,
+      "collapse": 0.1401,
+      "clean_acc": 0.5193,
+      "n_test": 2068,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.1937,
+          0.3845,
+          0.6723,
+          0.9618,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "label": "OFA/Pubmed",
+      "model": "OFA",
+      "dataset": "Pubmed",
+      "is_gfm": true,
+      "L": 1.38874,
+      "margin": 0.0454,
+      "rep_norm": 1.0,
+      "frac_pred": 0.0327,
+      "collapse": 0.0653,
+      "clean_acc": 0.4667,
+      "n_test": 19157,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.4035,
+          0.7198,
+          0.9679,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "offline": {
+    "GraphAny": {
+      "model": "GraphAny",
+      "carrier": "channel-logits[K*C=21]",
+      "L": 0.58275,
+      "L_sd": 0.0061,
+      "rep_norm": 1.3903,
+      "margin": 0.4335,
+      "n_nodes": 200,
+      "dim": 21,
+      "clean_acc": 0.799,
+      "note": "attention held clean -> g is a convex combination (L<=1 by construction)"
+    },
+    "GFT": {
+      "model": "GFT",
+      "carrier": "z[768] cosine-prototype head",
+      "L": 0.69109,
+      "L_sd": 0.50683,
+      "rep_norm": 2.8865,
+      "margin": 0.4942,
+      "n_nodes": 200,
+      "dim": 768,
+      "clean_acc": 0.7732,
+      "note": "continuous prototype head (dominant, differentiable); cosine ~ 1/||z||"
+    },
+    "ZeroG": {
+      "model": "ZeroG",
+      "carrier": "SBERT-node-emb[768] cosine readout",
+      "L": 0.10205,
+      "L_sd": 0.00965,
+      "rep_norm": 14.7926,
+      "margin": 0.1896,
+      "n_nodes": 200,
+      "dim": 768,
+      "clean_acc": 0.4705,
+      "note": "standardize(diag 1/sd) -> normalize -> cosine to class emb"
+    },
+    "PlainGNN": {
+      "model": "PlainGNN",
+      "carrier": "penultimate[64] linear head",
+      "L": 2.91746,
+      "L_band": [
+        1.4875,
+        5.7441
+      ],
+      "rep_norm": 3.1089,
+      "margin": 4.5863,
+      "per_cell": [
+        {
+          "key": "GCN/Cora",
+          "L": 2.43224,
+          "rep_norm": 3.5387,
+          "margin": 5.1433,
+          "clean_acc": 0.793
+        },
+        {
+          "key": "GraphSAGE/Cora",
+          "L": 1.67304,
+          "rep_norm": 4.6241,
+          "margin": 4.9028,
+          "clean_acc": 0.7827
+        },
+        {
+          "key": "GAT/Cora",
+          "L": 3.10212,
+          "rep_norm": 2.6223,
+          "margin": 4.8638,
+          "clean_acc": 0.7697
+        },
+        {
+          "key": "GCN/Citeseer",
+          "L": 2.04389,
+          "rep_norm": 3.6422,
+          "margin": 4.314,
+          "clean_acc": 0.6707
+        },
+        {
+          "key": "GraphSAGE/Citeseer",
+          "L": 1.48747,
+          "rep_norm": 8.1794,
+          "margin": 6.6494,
+          "clean_acc": 0.6237
+        },
+        {
+          "key": "GAT/Citeseer",
+          "L": 2.6136,
+          "rep_norm": 2.0322,
+          "margin": 3.5003,
+          "clean_acc": 0.6623
+        },
+        {
+          "key": "GCN/PubMed",
+          "L": 4.1266,
+          "rep_norm": 1.1116,
+          "margin": 4.0874,
+          "clean_acc": 0.7727
+        },
+        {
+          "key": "GraphSAGE/PubMed",
+          "L": 3.03408,
+          "rep_norm": 1.5056,
+          "margin": 4.1856,
+          "clean_acc": 0.7677
+        },
+        {
+          "key": "GAT/PubMed",
+          "L": 5.74406,
+          "rep_norm": 0.7242,
+          "margin": 3.6301,
+          "clean_acc": 0.7717
+        }
+      ],
+      "note": "L = sigma_max(head.weight); 3 arch x 3 ds x 3 seeds"
+    }
+  },
+  "_meta": {
+    "method": "local Lipschitz L=sigma_max(dg/dS) of decoder at clean test reps; per-node autograd Jacobian spectral norm avg; margin=clean top1-top2 logit gap",
+    "n_sample": 200
+  },
+  "hkuds": {
+    "OpenGraph": {
+      "model": "OpenGraph",
+      "carrier": "spectral token[1024] -> GraphTransformer",
+      "L": 0.8059,
+      "L_sd": 0.3686,
+      "rep_norm": 52.3376,
+      "margin": 4.4232,
+      "n_nodes": 40,
+      "dim": 1024,
+      "clean_acc": 0.7459,
+      "L_linear_probe": 15.5098,
+      "probe_acc": 0.982,
+      "anchor_passes": 3,
+      "note": "transformer-L averaged over anchor draws; linear probe on same token"
+    },
+    "AnyGraph": {
+      "model": "AnyGraph",
+      "carrier": "joint-SVD token[512] -> expert scorer",
+      "L": 30.0154,
+      "L_sd": 924.1849,
+      "L_emb": 0.2567,
+      "rep_norm": 42.0388,
+      "margin": 0.584,
+      "n_nodes": 12,
+      "dim": 512,
+      "note": "L = sigma_max(token->candidate-scores) [link-score units, NOT unit-comparable to class-logit decoders]; L_emb = sigma_max(token->node-emb); margin in link-score units (top1-top2 candidate gap)"
+    }
+  },
+  "analysis": {
+    "models": {
+      "OpenGraph": {
+        "L": 0.8059,
+        "rep_norm": 52.3376,
+        "margin": 4.4232,
+        "collapse": 0.151,
+        "frac_pred": 0.1049,
+        "kappa_struct": 42.1789
+      },
+      "GraphAny": {
+        "L": 0.58275,
+        "rep_norm": 1.3903,
+        "margin": 0.4335,
+        "collapse": 0.689,
+        "frac_pred": 0.5351,
+        "kappa_struct": 0.8102
+      },
+      "PlainGNN": {
+        "L": 2.91746,
+        "rep_norm": 3.1089,
+        "margin": 4.5863,
+        "collapse": 0.608,
+        "frac_pred": 0.5057,
+        "kappa_struct": 9.0701
+      },
+      "AnyGraph": {
+        "L": 0.2567,
+        "rep_norm": 42.0388,
+        "margin": 0.584,
+        "collapse": 0.564,
+        "note": "link-pred; L_emb (node-emb map); NOT class-logit units",
+        "frac_pred": 0.0541,
+        "kappa_struct": 10.7914
+      }
+    },
+    "prediction1_ordering": {
+      "models": [
+        "OpenGraph",
+        "AnyGraph",
+        "GraphAny",
+        "PlainGNN"
+      ],
+      "collapse": [
+        0.151,
+        0.564,
+        0.689,
+        0.608
+      ],
+      "frac_pred": [
+        0.1049,
+        0.0541,
+        0.5351,
+        0.5057
+      ],
+      "raw_L": [
+        0.8059,
+        0.2567,
+        0.58275,
+        2.91746
+      ],
+      "spearman_fracpred_vs_collapse_N4": {
+        "rho": 0.8,
+        "p": 0.2
+      },
+      "spearman_rawL_vs_collapse_N4": {
+        "rho": 0.0,
+        "p": 1.0,
+        "expect": "negative (higher L -> lower collapse)"
+      },
+      "spearman_fracpred_N3_classification_only": {
+        "rho": 1.0,
+        "p": 0.0
+      },
+      "fine_grained_N11": {
+        "n": 11,
+        "rho": 0.645,
+        "p": 0.032,
+        "mean_abs_err_frac": 0.0988,
+        "points": [
+          {
+            "label": "GCN/Cora",
+            "frac_pred": 0.5976,
+            "collapse": 0.605
+          },
+          {
+            "label": "GraphSAGE/Cora",
+            "frac_pred": 0.6337,
+            "collapse": 0.597
+          },
+          {
+            "label": "GAT/Cora",
+            "frac_pred": 0.5979,
+            "collapse": 0.6218
+          },
+          {
+            "label": "GCN/Citeseer",
+            "frac_pred": 0.5795,
+            "collapse": 0.5333
+          },
+          {
+            "label": "GraphSAGE/Citeseer",
+            "frac_pred": 0.5465,
+            "collapse": 0.4793
+          },
+          {
+            "label": "GAT/Citeseer",
+            "frac_pred": 0.659,
+            "collapse": 0.5897
+          },
+          {
+            "label": "GCN/PubMed",
+            "frac_pred": 0.8911,
+            "collapse": 0.6431
+          },
+          {
+            "label": "GraphSAGE/PubMed",
+            "frac_pred": 0.9163,
+            "collapse": 0.7039
+          },
+          {
+            "label": "GAT/PubMed",
+            "frac_pred": 0.8727,
+            "collapse": 0.6973
+          },
+          {
+            "label": "OpenGraph/cora",
+            "frac_pred": 0.1049,
+            "collapse": 0.151
+          },
+          {
+            "label": "GraphAny/cora",
+            "frac_pred": 0.5351,
+            "collapse": 0.689
+          }
+        ]
+      }
+    },
+    "prediction2_opengraph": {
+      "opengraph_transformer_L": 0.8059,
+      "opengraph_linear_probe_L": 15.5098,
+      "probe_acc": 0.982,
+      "plain_gnn_L_band": [
+        1.487,
+        5.744
+      ],
+      "plain_gnn_L_mean": 2.917,
+      "transformer_above_probe": false,
+      "transformer_above_gnn_band": false,
+      "verdict": "transformer per-node L is BELOW the linear probe on the SAME token AND BELOW the plain-GNN band: the trained transformer CONTRACTS, it does not amplify. OpenGraph's fragility is NOT high decoder-L; it is rep-geometry (large rep_norm x small margin) passed through a near-isometric decoder."
+    },
+    "verdict": "Structural decoder-Lipschitz L de-circularises kappa (no attack curve). The flip-budget law frac_collapse ~ margin/(L*rep_norm) QUANTITATIVELY tracks the measured collapse threshold across classification GFMs + plain GNNs (Spearman 0.645, N=11, mean abs err 0.099), predicting OpenGraph's 0.12-0.15 from clean reps alone. BUT the mechanism is NOT 'attention amplifies' (Kim et al.): OpenGraph's per-node transformer L=0.81 is BELOW both a linear probe on the same token (15.5) and the plain-GNN band; the spectral decoders CONTRACT per-node (OpenGraph 0.81, AnyGraph 0.26). Fragility is carried by rep GEOMETRY (large radius, small logit margin), not decoder gain."
+  }
+}

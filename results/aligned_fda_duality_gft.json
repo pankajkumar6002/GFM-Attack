@@ -1,0 +1,70 @@
+{
+ "model": "GFT",
+ "carrier": "z[768] codebook",
+ "device": "cpu",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "rows": [
+  {
+   "budget": 2.0,
+   "task": {
+    "asr": 0.4557,
+    "auc2s_global": 0.9268,
+    "auc_classcond": 0.6907,
+    "vq_residual_2s": 0.68,
+    "margin_2s": 0.7184,
+    "best_paper_detector": 0.9268
+   },
+   "fda": {
+    "asr": 0.6569,
+    "auc2s_global": 0.8508,
+    "auc_classcond": 0.0005,
+    "vq_residual_2s": 0.5958,
+    "margin_2s": 0.5364,
+    "best_paper_detector": 0.8508
+   }
+  },
+  {
+   "budget": 4.0,
+   "task": {
+    "asr": 0.7864,
+    "auc2s_global": 0.704,
+    "auc_classcond": 0.6281,
+    "vq_residual_2s": 0.8325,
+    "margin_2s": 0.8129,
+    "best_paper_detector": 0.8325
+   },
+   "fda": {
+    "asr": 0.8526,
+    "auc2s_global": 0.8546,
+    "auc_classcond": 0.0002,
+    "vq_residual_2s": 0.5914,
+    "margin_2s": 0.5097,
+    "best_paper_detector": 0.8546
+   }
+  },
+  {
+   "budget": 6.0,
+   "task": {
+    "asr": 0.9284,
+    "auc2s_global": 0.754,
+    "auc_classcond": 0.8012,
+    "vq_residual_2s": 0.8825,
+    "margin_2s": 0.8053,
+    "best_paper_detector": 0.8825
+   },
+   "fda": {
+    "asr": 0.8535,
+    "auc2s_global": 0.8547,
+    "auc_classcond": 0.0002,
+    "vq_residual_2s": 0.5918,
+    "margin_2s": 0.5107,
+    "best_paper_detector": 0.8547
+   }
+  }
+ ],
+ "verdict": "HOLDS: FDA flips and evades the class-conditional test, but a carrier detector still flags it (no free evasion survives on the paper's detectors)"
+}

@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "task": "review3 item 4 -- adaptive detection-penalty pareto (AUC vs ASR)",
+    "protocol": "detection_defense.py verbatim (50/50 ref/eval, detector on clean REF), seeds vary the split; mean/pstd over seeds.",
+    "dataset": "Cora",
+    "seeds": [
+      0,
+      1
+    ],
+    "device": "cpu",
+    "claim": "no lambda keeps ASR high AND two-sided detection AUC low; they trade off."
+  },
+  "GraphAny": {
+    "carrier": "dist[20] continuous",
+    "penalty": "Mahalanobis (one-sided) on dist",
+    "detector": "two-sided Mahalanobis density test",
+    "budget": 2.0,
+    "pareto": [
+      {
+        "lambda": 0.0,
+        "asr_mean": 0.3731,
+        "asr_std": 0.006,
+        "auc2_mean": 1.0,
+        "auc2_std": 0.0,
+        "auc1_mean": 1.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 0.005,
+        "asr_mean": 0.1193,
+        "asr_std": 0.0028,
+        "auc2_mean": 0.5366,
+        "auc2_std": 0.0024,
+        "auc1_mean": 0.4138,
+        "auc1_std": 0.0196
+      },
+      {
+        "lambda": 0.01,
+        "asr_mean": 0.0596,
+        "asr_std": 0.0036,
+        "auc2_mean": 0.5958,
+        "auc2_std": 0.0113,
+        "auc1_mean": 0.1316,
+        "auc1_std": 0.0121
+      },
+      {
+        "lambda": 0.02,
+        "asr_mean": 0.0291,
+        "asr_std": 0.0014,
+        "auc2_mean": 0.7239,
+        "auc2_std": 0.0033,
+        "auc1_mean": 0.0103,
+        "auc1_std": 0.0016
+      },
+      {
+        "lambda": 0.05,
+        "asr_mean": 0.0063,
+        "asr_std": 0.0012,
+        "auc2_mean": 0.7452,
+        "auc2_std": 0.0016,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 0.1,
+        "asr_mean": 0.005,
+        "asr_std": 0.0026,
+        "auc2_mean": 0.7471,
+        "auc2_std": 0.0031,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 0.5,
+        "asr_mean": 0.005,
+        "asr_std": 0.0026,
+        "auc2_mean": 0.748,
+        "auc2_std": 0.004,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      }
+    ],
+    "verdict": {
+      "asr_at_lambda0": 0.3731,
+      "asr_floor_used": 0.1119,
+      "auc_low_threshold": 0.75,
+      "high_asr_low_detection_lambda_exists": true,
+      "breakers": [
+        {
+          "lambda": 0.005,
+          "asr_mean": 0.1193,
+          "auc2_mean": 0.5366
+        }
+      ],
+      "best_for_attacker_point": {
+        "lambda": 0.005,
+        "asr_mean": 0.1193,
+        "auc2_mean": 0.5366
+      }
+    }
+  },
+  "GFT": {
+    "carrier": "z[768] codebook",
+    "penalty": "Mahalanobis-on-z (one-sided)",
+    "detector": "two-sided Mahalanobis-on-z density test",
+    "budget": 4.0,
+    "pareto": [
+      {
+        "lambda": 0.0,
+        "asr_mean": 0.4767,
+        "asr_std": 0.0039,
+        "auc2_mean": 1.0,
+        "auc2_std": 0.0,
+        "auc1_mean": 1.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 0.05,
+        "asr_mean": 0.5794,
+        "asr_std": 0.0053,
+        "auc2_mean": 0.8728,
+        "auc2_std": 0.0045,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 0.2,
+        "asr_mean": 0.3748,
+        "asr_std": 0.0192,
+        "auc2_mean": 0.8749,
+        "auc2_std": 0.0043,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 1.0,
+        "asr_mean": 0.2341,
+        "asr_std": 0.0106,
+        "auc2_mean": 0.8759,
+        "auc2_std": 0.0043,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      },
+      {
+        "lambda": 5.0,
+        "asr_mean": 0.1843,
+        "asr_std": 0.0127,
+        "auc2_mean": 0.876,
+        "auc2_std": 0.0044,
+        "auc1_mean": 0.0,
+        "auc1_std": 0.0
+      }
+    ],
+    "verdict": {
+      "asr_at_lambda0": 0.4767,
+      "asr_floor_used": 0.143,
+      "auc_low_threshold": 0.75,
+      "high_asr_low_detection_lambda_exists": false,
+      "breakers": [],
+      "best_for_attacker_point": {
+        "lambda": 0.05,
+        "asr_mean": 0.5794,
+        "auc2_mean": 0.8728
+      }
+    }
+  }
+}

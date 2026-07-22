@@ -1,0 +1,44 @@
+{
+ "model": "ZeroG",
+ "dataset": "Cora",
+ "N": 2068,
+ "C": 7,
+ "ambient_dim": 768,
+ "effective_dim_participation_ratio": 75.5,
+ "per_k": {
+  "10": {
+   "mean_class_cov_condition_number": 8.56,
+   "median_class_cov_condition_number": 7.57,
+   "mean_effrank_fraction_of_k": 0.699,
+   "linear_separability_train_acc": 0.705,
+   "fda_vs_pgd_direction_cosine_mean": 0.8675,
+   "fda_vs_pgd_direction_cosine_median": 0.8745,
+   "frac_nodes_fda_dir_below_0.9_cosine": 0.6596,
+   "maha_vs_centroid_class_disagree_frac": 0.1838
+  },
+  "20": {
+   "mean_class_cov_condition_number": 17.58,
+   "median_class_cov_condition_number": 17.35,
+   "mean_effrank_fraction_of_k": 0.577,
+   "linear_separability_train_acc": 0.7471,
+   "fda_vs_pgd_direction_cosine_mean": 0.8154,
+   "fda_vs_pgd_direction_cosine_median": 0.8183,
+   "frac_nodes_fda_dir_below_0.9_cosine": 0.9386,
+   "maha_vs_centroid_class_disagree_frac": 0.222
+  },
+  "50": {
+   "mean_class_cov_condition_number": 55.97,
+   "median_class_cov_condition_number": 52.19,
+   "mean_effrank_fraction_of_k": 0.421,
+   "linear_separability_train_acc": 0.7872,
+   "fda_vs_pgd_direction_cosine_mean": 0.7095,
+   "fda_vs_pgd_direction_cosine_median": 0.7163,
+   "frac_nodes_fda_dir_below_0.9_cosine": 0.9995,
+   "maha_vs_centroid_class_disagree_frac": 0.2471
+  }
+ },
+ "verdict_k20": {
+  "reduces_to_targeted_pgd": false,
+  "reasoning": "covariance is anisotropic and/or bends the attack direction and/or classes overlap => Aligned-FDA is a distinct method with headroom"
+ }
+}

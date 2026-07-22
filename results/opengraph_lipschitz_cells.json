@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "purpose": "REAL OpenGraph cells for the decoder-Lipschitz collapse law (fig:predobs).",
+    "frac_pred": "margin/(L*rep_norm), L = mean per-node GraphTransformer-decoder Jacobian spectral norm (matches scripts/lipschitz_hkuds.py::opengraph)",
+    "collapse": "smallest rep-space token-budget frac with ASR>=0.5 (scripts/attack_opengraph_repspace.py::craft)"
+  },
+  "cells": [
+    {
+      "label": "OpenGraph/cora",
+      "model": "OpenGraph",
+      "dataset": "cora",
+      "is_gfm": true,
+      "L": 0.86895,
+      "margin": 4.4651,
+      "rep_norm": 52.3387,
+      "frac_pred": 0.0982,
+      "collapse": 0.1491,
+      "clean_acc": 0.7482,
+      "n_test": 1000,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.1152,
+          0.2836,
+          0.7244,
+          0.9429,
+          0.9905,
+          0.983
+        ]
+      }
+    },
+    {
+      "label": "OpenGraph/citeseer",
+      "model": "OpenGraph",
+      "dataset": "citeseer",
+      "is_gfm": true,
+      "L": 1.4282,
+      "margin": 4.5246,
+      "rep_norm": 69.2013,
+      "frac_pred": 0.0458,
+      "collapse": 0.0896,
+      "clean_acc": 0.5982,
+      "n_test": 1000,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.238,
+          0.569,
+          0.8295,
+          0.9754,
+          0.9811,
+          0.9808
+        ]
+      }
+    }
+  ]
+}

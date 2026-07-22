@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "purpose": "REAL GFT cells for the decoder-Lipschitz collapse law (fig:predobs), to grow the GFM count beyond the two cells (OpenGraph/cora, GraphAny/cora).",
+    "frac_pred": "margin / (L * rep_norm), L = mean per-node decoder-Jacobian spectral norm (matches scripts/lipschitz_offline.py::gft)",
+    "collapse": "smallest rep-space budget frac (of mean rep norm) with ASR>=0.5 on the real decoder (matches scripts/fragility2_gft.py::collapse_threshold)"
+  },
+  "cells": [
+    {
+      "label": "GFT/arxiv",
+      "model": "GFT",
+      "dataset": "arxiv",
+      "is_gfm": true,
+      "L": 7.6818,
+      "margin": 0.3222,
+      "rep_norm": 0.7215,
+      "frac_pred": 0.0581,
+      "collapse": 0.5785,
+      "clean_acc": 0.7107,
+      "n_test": 48603,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0681,
+          0.132,
+          0.2449,
+          0.4084,
+          0.6137,
+          0.8342
+        ]
+      }
+    },
+    {
+      "label": "GFT/cora",
+      "model": "GFT",
+      "dataset": "cora",
+      "is_gfm": true,
+      "L": 0.64399,
+      "margin": 0.545,
+      "rep_norm": 2.8122,
+      "frac_pred": 0.3009,
+      "collapse": 0.7809,
+      "clean_acc": 0.7892,
+      "n_test": 2068,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0319,
+          0.0668,
+          0.1397,
+          0.269,
+          0.5116,
+          0.8536
+        ]
+      }
+    },
+    {
+      "label": "GFT/pubmed",
+      "model": "GFT",
+      "dataset": "pubmed",
+      "is_gfm": true,
+      "L": 0.13578,
+      "margin": 0.9706,
+      "rep_norm": 10.9199,
+      "frac_pred": 0.6546,
+      "collapse": 0.9699,
+      "clean_acc": 0.73,
+      "n_test": 19157,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.031,
+          0.0578,
+          0.111,
+          0.2123,
+          0.4184,
+          0.8027
+        ]
+      }
+    },
+    {
+      "label": "GFT/wikics",
+      "model": "GFT",
+      "dataset": "wikics",
+      "is_gfm": true,
+      "L": 1.13848,
+      "margin": 0.4856,
+      "rep_norm": 1.8149,
+      "frac_pred": 0.235,
+      "collapse": 0.7625,
+      "clean_acc": 0.8018,
+      "n_test": 5847,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0284,
+          0.0614,
+          0.1316,
+          0.2873,
+          0.522,
+          0.8362
+        ]
+      }
+    }
+  ]
+}

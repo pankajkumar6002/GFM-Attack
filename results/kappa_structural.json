@@ -1,0 +1,92 @@
+{
+  "hinge": "1 -- de-circularize kappa (structural, no attack curve) + item6 unit-invariance",
+  "fitted_kappa_cross_carrier": {
+    "spearman_kappa_ols_vs_asr": 0.65,
+    "spearman_kappa_secant_vs_asr": 0.71,
+    "note": "referee cited 0.90; the archived kappa.json gives 0.65 (ols)/0.71 (secant) over 29 cells"
+  },
+  "item6_unit_invariance": {
+    "test": "multiply each carrier-family kappa by an independent positive constant 10^U(-2,2), recompute Spearman(kappa,ASR)",
+    "baseline_rho": 0.65,
+    "under_random_per_carrier_rescale": {
+      "mean": 0.451,
+      "sd": 0.36,
+      "min": -0.6,
+      "max": 0.953,
+      "pct5": -0.218,
+      "pct50": 0.511,
+      "pct95": 0.924
+    },
+    "verdict": "cross-carrier Spearman is NOT invariant to per-carrier unit choice; it swings from -0.60 to +0.95. The 0.65-0.90 headline is a unit-selection artifact."
+  },
+  "within_carrier_unit_invariant_spearman": {
+    "codebook-L": {
+      "n": 4,
+      "spearman": 0.8,
+      "models": [
+        "GFT"
+      ]
+    },
+    "edge-frac": {
+      "n": 9,
+      "spearman": 0.633,
+      "models": [
+        "AnyGraph",
+        "OpenGraph"
+      ]
+    },
+    "emb-L2": {
+      "n": 7,
+      "spearman": 0.802,
+      "models": [
+        "OFA",
+        "ZeroG"
+      ]
+    },
+    "feat-Linf-eps": {
+      "n": 9,
+      "spearman": 0.867,
+      "models": [
+        "GraphAny"
+      ]
+    }
+  },
+  "structural_spectral_davis_kahan": {
+    "quantity": "1/(sigma_k - sigma_{k+1}) of D^-1/2 A D^-1/2 at retained SVD rank k=latdim=1024 (OpenGraph/AnyGraph tokenizer)",
+    "per_graph": {
+      "cora": {
+        "sigma_k": 0.5,
+        "gap_boundary": 1.1102230246251565e-16,
+        "inv_gap": 9007199254740992.0,
+        "windowed_median_inv_gap": 38445.5
+      },
+      "citeseer": {
+        "sigma_k": 0.74106,
+        "gap_boundary": 6.407800193442004e-05,
+        "inv_gap": 15605.979740495648,
+        "windowed_median_inv_gap": 2497.7
+      },
+      "pubmed": {
+        "sigma_k": 0.80848,
+        "gap_boundary": 0.0002143858069085791,
+        "inv_gap": 4664.487889473166,
+        "windowed_median_inv_gap": 10253.8
+      }
+    },
+    "verdict": "DEGENERATE, not usable. Cora has an exact multiplicity at sigma=0.5 (gap=1.1e-16, machine eps), Citeseer/PubMed gaps ~1e-4. The retained-rank boundary sits in the near-degenerate bulk, so 1/gap is ill-defined and cannot serve as a clean same-unit structural kappa. This degeneracy is itself the structural reason the spectral INPUT attack is weak/unstable: SVD-backward blows up (NaN) so edges cannot rotate the subspace."
+  },
+  "structural_codebook_nn_gap": {
+    "quantity": "cosine gap top1-top2 code per (node,head), GFT-Cora",
+    "median": 0.602,
+    "mean": 0.534,
+    "per_node_min_across_heads_median": 0.382,
+    "verdict": "LARGE codebook separation -> structurally explains GFT's SMALLEST measured kappa (0.06 codebook-L). Single model/dataset (only cora z available) -> descriptor, not a correlation."
+  },
+  "structural_text_standardization": {
+    "quantity": "does the decoder standardize node embeddings before the cosine readout?",
+    "ZeroG": true,
+    "OFA": false,
+    "verdict": "Both text carriers are fully exposed to the ATTACK (kappa 1.5-9.4), so the flag does not discriminate attack success. It DOES predict DETECTABILITY: ZeroG (standardizes) is the hardest to detect in Section 5 (class-Maha AUC 0.66) vs GraphAny/GFT carriers at AUC 1.0. So the flag is a structural predictor of the detection result, not of reachability."
+  },
+  "overall_verdict": "Structural Davis-Kahan kappa is NOT computable as a clean scalar (degenerate boundary). The fitted kappa is a valid WITHIN-carrier, unit-invariant descriptor (Spearman 0.63-0.87 per family) but its cross-carrier pooling is a unit-selection artifact (-0.60..+0.95). RECOMMENDATION: DEMOTE kappa from the abstract/contributions to a post-hoc, within-carrier descriptor. Per-carrier structural corroborations exist (codebook NN-gap explains GFT's tiny kappa; spectral degeneracy explains the weak spectral input attack; standardization explains ZeroG's low detectability) but they do NOT compose into one cross-carrier structural kappa with comparable units."
+}

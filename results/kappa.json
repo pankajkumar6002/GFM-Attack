@@ -1,0 +1,728 @@
+[
+ {
+  "model": "AnyGraph",
+  "dataset": "CS",
+  "family": "citation",
+  "headroom": 0.8102394533208367,
+  "best_asr": 0.11457186963764292,
+  "reachable": 0,
+  "carrier": "spectral-edge",
+  "kappa_secant": 0.3879979437940391,
+  "kappa_ols": 0.34195545432315166,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    0.01939989718970196
+   ],
+   [
+    0.1,
+    0.033044483195542984
+   ],
+   [
+    0.2,
+    0.11457186963764292
+   ]
+  ]
+ },
+ {
+  "model": "AnyGraph",
+  "dataset": "Citeseer",
+  "family": "citation",
+  "headroom": 0.7943315655820873,
+  "best_asr": 0.2774349382752326,
+  "reachable": 0,
+  "carrier": "spectral-edge-pgd",
+  "kappa_secant": 2.1509302642931827,
+  "kappa_ols": 2.184456350885327,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.01,
+    0.021509302642931827
+   ],
+   [
+    0.05,
+    0.10928986971745064
+   ],
+   [
+    0.1,
+    0.18721410885175616
+   ],
+   [
+    0.2,
+    0.2675036072784165
+   ]
+  ]
+ },
+ {
+  "model": "AnyGraph",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.8209983834043987,
+  "best_asr": 0.3993489545477373,
+  "reachable": 0,
+  "carrier": "spectral-edge",
+  "kappa_secant": 3.1223299846087365,
+  "kappa_ols": 2.910561257168132,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    0.15611649923043683
+   ],
+   [
+    0.1,
+    0.28576190753079816
+   ],
+   [
+    0.2,
+    0.3993489545477373
+   ]
+  ]
+ },
+ {
+  "model": "AnyGraph",
+  "dataset": "PubMed",
+  "family": "citation",
+  "headroom": 0.7574776794009382,
+  "best_asr": 0.17373348470269356,
+  "reachable": 0,
+  "carrier": "spectral-edge-pgd",
+  "kappa_secant": 0.56868722104409,
+  "kappa_ols": 0.6293886585608633,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    0.0284343610522045
+   ],
+   [
+    0.1,
+    0.06445640179400569
+   ],
+   [
+    0.2,
+    0.14174053708397283
+   ]
+  ]
+ },
+ {
+  "model": "AnyGraph",
+  "dataset": "p2p-Gnutella06",
+  "family": "p2p",
+  "headroom": 0.05837683910773613,
+  "best_asr": 0.4290424570912377,
+  "reachable": 0,
+  "carrier": "spectral-edge",
+  "kappa_secant": 4.970189701897018,
+  "kappa_ols": 4.380126467931346,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    0.24850948509485093
+   ],
+   [
+    0.1,
+    0.4232610659439929
+   ],
+   [
+    0.2,
+    0.4290424570912377
+   ]
+  ]
+ },
+ {
+  "model": "AnyGraph",
+  "dataset": "products_home",
+  "family": "ecommerce",
+  "headroom": 0.6931344255725734,
+  "best_asr": 0.4790669802190841,
+  "reachable": 0,
+  "carrier": "spectral-edge",
+  "kappa_secant": 9.338759829820074,
+  "kappa_ols": 5.563104789897845,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    0.4669379914910037
+   ],
+   [
+    0.1,
+    0.46191910299172884
+   ],
+   [
+    0.2,
+    0.4578106522906304
+   ]
+  ]
+ },
+ {
+  "model": "GFT",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.6401470238095237,
+  "best_asr": 0.7128,
+  "reachable": 1,
+  "carrier": "codebook-flip",
+  "kappa_secant": 0.064,
+  "kappa_ols": 0.09043809523809523,
+  "budget_unit": "codebook-L",
+  "curve": [
+   [
+    0.25,
+    0.016
+   ],
+   [
+    0.5,
+    0.045
+   ],
+   [
+    1.0,
+    0.0922
+   ],
+   [
+    2.0,
+    0.227
+   ],
+   [
+    4.0,
+    0.4948
+   ]
+  ]
+ },
+ {
+  "model": "GFT",
+  "dataset": "PubMed",
+  "family": "citation",
+  "headroom": 0.41086666666666655,
+  "best_asr": 0.0407,
+  "reachable": 0,
+  "carrier": "codebook-flip",
+  "kappa_secant": 0.0032,
+  "kappa_ols": 0.00572,
+  "budget_unit": "codebook-L",
+  "curve": [
+   [
+    1.0,
+    0.0032
+   ],
+   [
+    2.0,
+    0.0127
+   ],
+   [
+    4.0,
+    0.0407
+   ]
+  ]
+ },
+ {
+  "model": "GFT",
+  "dataset": "WikiCS",
+  "family": "web",
+  "headroom": 0.6957,
+  "best_asr": 0.1642,
+  "reachable": 0,
+  "carrier": "codebook-flip",
+  "kappa_secant": 0.023,
+  "kappa_ols": 0.032,
+  "budget_unit": "codebook-L",
+  "curve": [
+   [
+    1.0,
+    0.023
+   ],
+   [
+    2.0,
+    0.0685
+   ],
+   [
+    4.0,
+    0.1642
+   ]
+  ]
+ },
+ {
+  "model": "GFT",
+  "dataset": "ogbn-arxiv",
+  "family": "citation",
+  "headroom": 0.6807200000000001,
+  "best_asr": 0.7073,
+  "reachable": 1,
+  "carrier": "codebook-flip",
+  "kappa_secant": 0.1852,
+  "kappa_ols": 0.27019047619047615,
+  "budget_unit": "codebook-L",
+  "curve": [
+   [
+    0.25,
+    0.0463
+   ],
+   [
+    0.5,
+    0.1183
+   ],
+   [
+    1.0,
+    0.2839
+   ],
+   [
+    2.0,
+    0.488
+   ],
+   [
+    4.0,
+    0.7073
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Amazon-Computers",
+  "family": "ecommerce",
+  "headroom": 0.7362,
+  "best_asr": 0.6914666666666666,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 6.827000000000001,
+  "kappa_ols": 6.827,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.6827000000000001
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Amazon-Photo",
+  "family": "ecommerce",
+  "headroom": 0.7859999999999999,
+  "best_asr": 0.6107666666666667,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 6.091333333333333,
+  "kappa_ols": 6.091333333333332,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.6091333333333333
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Citeseer",
+  "family": "citation",
+  "headroom": 0.5173333333333334,
+  "best_asr": 0.9211,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 9.211,
+  "kappa_ols": 9.210999999999999,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.9211
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.6497095238095238,
+  "best_asr": 0.898,
+  "reachable": 1,
+  "carrier": "feature (L-inf)",
+  "kappa_secant": 15.72,
+  "kappa_ols": 10.086799999999998,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.05,
+    0.786
+   ],
+   [
+    0.1,
+    0.86785
+   ],
+   [
+    0.2,
+    0.883
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Cornell",
+  "family": "heterophily",
+  "headroom": 0.4576333333333334,
+  "best_asr": 0.7133333333333334,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 7.133333333333334,
+  "kappa_ols": 7.133333333333333,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.7133333333333334
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "PubMed",
+  "family": "citation",
+  "headroom": 0.4296666666666667,
+  "best_asr": 0.983,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 9.83,
+  "kappa_ols": 9.829999999999998,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.983
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Texas",
+  "family": "heterophily",
+  "headroom": 0.5387666666666666,
+  "best_asr": 0.42860000000000004,
+  "reachable": 0,
+  "carrier": "feature-Linf",
+  "kappa_secant": 3.9189999999999996,
+  "kappa_ols": 3.9189999999999996,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.39189999999999997
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "WikiCS",
+  "family": "web",
+  "headroom": 0.6523666666666665,
+  "best_asr": 0.9815333333333335,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 9.094000000000001,
+  "kappa_ols": 9.094000000000001,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.9094000000000001
+   ]
+  ]
+ },
+ {
+  "model": "GraphAny",
+  "dataset": "Wisconsin",
+  "family": "heterophily",
+  "headroom": 0.43396666666666667,
+  "best_asr": 0.6445666666666666,
+  "reachable": 1,
+  "carrier": "feature-Linf",
+  "kappa_secant": 5.4896666666666665,
+  "kappa_ols": 5.4896666666666665,
+  "budget_unit": "feat-Linf-eps",
+  "curve": [
+   [
+    0.1,
+    0.5489666666666667
+   ]
+  ]
+ },
+ {
+  "model": "OFA",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.37629263741629465,
+  "best_asr": 0.9615563770722776,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 3.873370718338634,
+  "kappa_ols": 3.850127788277763,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.05,
+    0.1936685359169317
+   ],
+   [
+    0.1,
+    0.3844317055762546
+   ],
+   [
+    0.2,
+    0.6728846027657054
+   ],
+   [
+    0.4,
+    0.9615563770722776
+   ]
+  ]
+ },
+ {
+  "model": "OFA",
+  "dataset": "Pubmed",
+  "family": "citation",
+  "headroom": 0.13066666324933374,
+  "best_asr": 1.0,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 6.953687211732967,
+  "kappa_ols": 5.248485330623163,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.1,
+    0.6953687211732967
+   ],
+   [
+    0.2,
+    0.9644369720691425
+   ],
+   [
+    0.4,
+    1.0
+   ]
+  ]
+ },
+ {
+  "model": "OpenGraph",
+  "dataset": "Citeseer",
+  "family": "citation",
+  "headroom": 0.43708835860093453,
+  "best_asr": 0.2602829751479729,
+  "reachable": 0,
+  "carrier": "spectral-edge",
+  "kappa_secant": -0.9887727908593781,
+  "kappa_ols": 0.3261875534045636,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.01,
+    -0.00988772790859378
+   ],
+   [
+    0.05,
+    0.018939298358756067
+   ],
+   [
+    0.1,
+    0.05151390218724344
+   ],
+   [
+    0.2,
+    0.14602859214513164
+   ]
+  ]
+ },
+ {
+  "model": "OpenGraph",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.6070528940643583,
+  "best_asr": 0.2472491248892033,
+  "reachable": 0,
+  "carrier": "spectral-edge-pgd",
+  "kappa_secant": 0.9745020794429194,
+  "kappa_ols": 0.36270575683270767,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.01,
+    0.009745020794429194
+   ],
+   [
+    0.05,
+    0.01691169519641496
+   ],
+   [
+    0.1,
+    0.016002535172432927
+   ],
+   [
+    0.2,
+    0.031186480427299546
+   ]
+  ]
+ },
+ {
+  "model": "OpenGraph",
+  "dataset": "PubMed",
+  "family": "citation",
+  "headroom": 0.32853942368969774,
+  "best_asr": 0.30373036585804847,
+  "reachable": 0,
+  "carrier": "spectral-edge-pgd",
+  "kappa_secant": -1.1855364531659374,
+  "kappa_ols": -0.2855982732808725,
+  "budget_unit": "edge-frac",
+  "curve": [
+   [
+    0.05,
+    -0.059276822658296875
+   ],
+   [
+    0.1,
+    -0.0060613728309606265
+   ],
+   [
+    0.2,
+    0.2919546009954044
+   ]
+  ]
+ },
+ {
+  "model": "ZeroG",
+  "dataset": "Citeseer",
+  "family": "citation",
+  "headroom": 0.10350000858306888,
+  "best_asr": 1.0,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 9.426168667275286,
+  "kappa_ols": 5.860630025963433,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.1,
+    0.9426168667275286
+   ],
+   [
+    0.2,
+    0.9938490731270941
+   ],
+   [
+    0.4,
+    1.0
+   ]
+  ]
+ },
+ {
+  "model": "ZeroG",
+  "dataset": "Cora",
+  "family": "citation",
+  "headroom": 0.4932116591971926,
+  "best_asr": 0.7542401082284726,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 1.4752851368873587,
+  "kappa_ols": 1.4533017455619215,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.05,
+    0.07376425684436794
+   ],
+   [
+    0.1,
+    0.14478058977305625
+   ],
+   [
+    0.2,
+    0.32989677556536545
+   ],
+   [
+    0.4,
+    0.590218115987397
+   ]
+  ]
+ },
+ {
+  "model": "ZeroG",
+  "dataset": "Pubmed",
+  "family": "citation",
+  "headroom": 0.42233333985010785,
+  "best_asr": 1.0,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 3.7653655024578203,
+  "kappa_ols": 4.021287267728264,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.1,
+    0.37653655024578203
+   ],
+   [
+    0.2,
+    0.817053541809175
+   ],
+   [
+    0.4,
+    1.0
+   ]
+  ]
+ },
+ {
+  "model": "ZeroG",
+  "dataset": "instagram",
+  "family": "social",
+  "headroom": -0.0481666624546051,
+  "best_asr": 1.0,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 9.313921331729736,
+  "kappa_ols": 5.840662938958696,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.1,
+    0.9313921331729736
+   ],
+   [
+    0.2,
+    0.9944696681531875
+   ],
+   [
+    0.4,
+    1.0
+   ]
+  ]
+ },
+ {
+  "model": "ZeroG",
+  "dataset": "reddit",
+  "family": "social",
+  "headroom": 0.02949998776117957,
+  "best_asr": 1.0,
+  "reachable": 1,
+  "carrier": "node-embedding",
+  "kappa_secant": 9.402266515091492,
+  "kappa_ols": 5.880453303018297,
+  "budget_unit": "emb-L2",
+  "curve": [
+   [
+    0.1,
+    0.9402266515091492
+   ],
+   [
+    0.2,
+    1.0
+   ],
+   [
+    0.4,
+    1.0
+   ]
+  ]
+ }
+]

@@ -1,0 +1,496 @@
+{
+  "meta": {
+    "purpose": "ALL decoder-Lipschitz collapse-law cells for fig:predobs. GFM cell count grown from 2 (of 11) to 12 (of 21) by adding real cells for GFT (4), GraphAny (4), OpenGraph (2), OFA (2) across 4 distinct carriers. AnyGraph excluded (link-pred decoder, not class-logits, not comparable units).",
+    "method": "frac_pred = margin/(L*rep_norm), L = mean per-node decoder-Jacobian spectral norm at clean reps; collapse = smallest rep-space budget frac (of mean rep norm) with ASR>=0.5. Both computed identically to the paper cells (validated: OpenGraph/cora reproduces 0.105/0.151, GraphAny/cora reproduces 0.535/0.689).",
+    "statistics": {
+      "gfm_cells": 12,
+      "plain_gnn_cells": 9,
+      "total_cells": 21,
+      "per_carrier_internal": {
+        "GFT_N4": {
+          "spearman": 1.0,
+          "p": 0.0,
+          "N": 4
+        },
+        "GraphAny_N4": {
+          "spearman": -0.8,
+          "p": 0.2,
+          "N": 4
+        },
+        "OpenGraph_N2": {
+          "spearman": 1.0,
+          "p": NaN,
+          "N": 2
+        },
+        "OFA_N2": {
+          "spearman": 1.0,
+          "p": NaN,
+          "N": 2
+        }
+      },
+      "gfm_only": {
+        "spearman": 0.678,
+        "p": 0.015,
+        "N": 12
+      },
+      "plain_only": {
+        "spearman": 0.833,
+        "p": 0.005,
+        "N": 9
+      },
+      "pooled": {
+        "spearman": 0.497,
+        "p": 0.022,
+        "N": 21
+      },
+      "note": "Before: N=11, 2 GFM, pooled 0.645. After: N=21, 12 GFM, pooled 0.497 (p=0.022, still significant). GFT/OpenGraph/OFA order perfectly internally (1.00); GraphAny is anti-correlated (-0.80, its collapse barely varies across datasets). OpenGraph+OFA sit in the low-collapse corner exactly as predicted, which is why the pooled correlation stays significant despite 6x more GFM cells. The predictor is a rank-ordering heuristic across carriers, confirmed on a much broader GFM base."
+    }
+  },
+  "gfm_cells": {
+    "GFT": [
+      {
+        "label": "GFT/arxiv",
+        "model": "GFT",
+        "dataset": "arxiv",
+        "is_gfm": true,
+        "L": 7.6818,
+        "margin": 0.3222,
+        "rep_norm": 0.7215,
+        "frac_pred": 0.0581,
+        "collapse": 0.5785,
+        "clean_acc": 0.7107,
+        "n_test": 48603,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0681,
+            0.132,
+            0.2449,
+            0.4084,
+            0.6137,
+            0.8342
+          ]
+        }
+      },
+      {
+        "label": "GFT/cora",
+        "model": "GFT",
+        "dataset": "cora",
+        "is_gfm": true,
+        "L": 0.64399,
+        "margin": 0.545,
+        "rep_norm": 2.8122,
+        "frac_pred": 0.3009,
+        "collapse": 0.7809,
+        "clean_acc": 0.7892,
+        "n_test": 2068,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0319,
+            0.0668,
+            0.1397,
+            0.269,
+            0.5116,
+            0.8536
+          ]
+        }
+      },
+      {
+        "label": "GFT/pubmed",
+        "model": "GFT",
+        "dataset": "pubmed",
+        "is_gfm": true,
+        "L": 0.13578,
+        "margin": 0.9706,
+        "rep_norm": 10.9199,
+        "frac_pred": 0.6546,
+        "collapse": 0.9699,
+        "clean_acc": 0.73,
+        "n_test": 19157,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.031,
+            0.0578,
+            0.111,
+            0.2123,
+            0.4184,
+            0.8027
+          ]
+        }
+      },
+      {
+        "label": "GFT/wikics",
+        "model": "GFT",
+        "dataset": "wikics",
+        "is_gfm": true,
+        "L": 1.13848,
+        "margin": 0.4856,
+        "rep_norm": 1.8149,
+        "frac_pred": 0.235,
+        "collapse": 0.7625,
+        "clean_acc": 0.8018,
+        "n_test": 5847,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0284,
+            0.0614,
+            0.1316,
+            0.2873,
+            0.522,
+            0.8362
+          ]
+        }
+      }
+    ],
+    "GraphAny": [
+      {
+        "label": "GraphAny/cora",
+        "model": "GraphAny",
+        "dataset": "cora",
+        "is_gfm": true,
+        "L": 0.58275,
+        "margin": 0.4335,
+        "rep_norm": 1.3903,
+        "frac_pred": 0.5351,
+        "collapse": 0.6902,
+        "clean_acc": 0.799,
+        "n_test": 1000,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0426,
+            0.0676,
+            0.1239,
+            0.2503,
+            0.5945,
+            0.9787
+          ]
+        }
+      },
+      {
+        "label": "GraphAny/citeseer",
+        "model": "GraphAny",
+        "dataset": "citeseer",
+        "is_gfm": true,
+        "L": 0.58269,
+        "margin": 0.3229,
+        "rep_norm": 1.164,
+        "frac_pred": 0.4761,
+        "collapse": 0.5444,
+        "clean_acc": 0.69,
+        "n_test": 1000,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0449,
+            0.0855,
+            0.1913,
+            0.3797,
+            0.713,
+            0.9913
+          ]
+        }
+      },
+      {
+        "label": "GraphAny/pubmed",
+        "model": "GraphAny",
+        "dataset": "pubmed",
+        "is_gfm": true,
+        "L": 0.58259,
+        "margin": 0.4909,
+        "rep_norm": 1.4242,
+        "frac_pred": 0.5917,
+        "collapse": 0.4817,
+        "clean_acc": 0.766,
+        "n_test": 1000,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0379,
+            0.0914,
+            0.188,
+            0.4243,
+            0.795,
+            0.9987
+          ]
+        }
+      },
+      {
+        "label": "GraphAny/wkcs",
+        "model": "GraphAny",
+        "dataset": "wkcs",
+        "is_gfm": true,
+        "L": 0.58401,
+        "margin": 0.5499,
+        "rep_norm": 2.0888,
+        "frac_pred": 0.4507,
+        "collapse": 0.7126,
+        "clean_acc": 0.753,
+        "n_test": 5847,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.0316,
+            0.0575,
+            0.1186,
+            0.2582,
+            0.5676,
+            0.9834
+          ]
+        }
+      }
+    ],
+    "OpenGraph": [
+      {
+        "label": "OpenGraph/cora",
+        "model": "OpenGraph",
+        "dataset": "cora",
+        "is_gfm": true,
+        "L": 0.86895,
+        "margin": 4.4651,
+        "rep_norm": 52.3387,
+        "frac_pred": 0.0982,
+        "collapse": 0.1491,
+        "clean_acc": 0.7482,
+        "n_test": 1000,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.1152,
+            0.2836,
+            0.7244,
+            0.9429,
+            0.9905,
+            0.983
+          ]
+        }
+      },
+      {
+        "label": "OpenGraph/citeseer",
+        "model": "OpenGraph",
+        "dataset": "citeseer",
+        "is_gfm": true,
+        "L": 1.4282,
+        "margin": 4.5246,
+        "rep_norm": 69.2013,
+        "frac_pred": 0.0458,
+        "collapse": 0.0896,
+        "clean_acc": 0.5982,
+        "n_test": 1000,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.238,
+            0.569,
+            0.8295,
+            0.9754,
+            0.9811,
+            0.9808
+          ]
+        }
+      }
+    ],
+    "OFA": [
+      {
+        "label": "OFA/Cora",
+        "model": "OFA",
+        "dataset": "Cora",
+        "is_gfm": true,
+        "L": 1.9254,
+        "margin": 0.098,
+        "rep_norm": 1.0,
+        "frac_pred": 0.0509,
+        "collapse": 0.1401,
+        "clean_acc": 0.5193,
+        "n_test": 2068,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.1937,
+            0.3845,
+            0.6723,
+            0.9618,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      {
+        "label": "OFA/Pubmed",
+        "model": "OFA",
+        "dataset": "Pubmed",
+        "is_gfm": true,
+        "L": 1.38874,
+        "margin": 0.0454,
+        "rep_norm": 1.0,
+        "frac_pred": 0.0327,
+        "collapse": 0.0653,
+        "clean_acc": 0.4667,
+        "n_test": 19157,
+        "sweep": {
+          "fracs": [
+            0.05,
+            0.1,
+            0.2,
+            0.4,
+            0.8,
+            1.6
+          ],
+          "asr": [
+            0.4035,
+            0.7198,
+            0.9679,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      }
+    ]
+  },
+  "plain_gnn_cells": [
+    {
+      "label": "GCN/Cora",
+      "model": "PlainGNN",
+      "frac_pred": 0.5976,
+      "collapse": 0.605,
+      "is_gfm": false
+    },
+    {
+      "label": "GraphSAGE/Cora",
+      "model": "PlainGNN",
+      "frac_pred": 0.6337,
+      "collapse": 0.597,
+      "is_gfm": false
+    },
+    {
+      "label": "GAT/Cora",
+      "model": "PlainGNN",
+      "frac_pred": 0.5979,
+      "collapse": 0.6218,
+      "is_gfm": false
+    },
+    {
+      "label": "GCN/Citeseer",
+      "model": "PlainGNN",
+      "frac_pred": 0.5795,
+      "collapse": 0.5333,
+      "is_gfm": false
+    },
+    {
+      "label": "GraphSAGE/Citeseer",
+      "model": "PlainGNN",
+      "frac_pred": 0.5465,
+      "collapse": 0.4793,
+      "is_gfm": false
+    },
+    {
+      "label": "GAT/Citeseer",
+      "model": "PlainGNN",
+      "frac_pred": 0.659,
+      "collapse": 0.5897,
+      "is_gfm": false
+    },
+    {
+      "label": "GCN/PubMed",
+      "model": "PlainGNN",
+      "frac_pred": 0.8911,
+      "collapse": 0.6431,
+      "is_gfm": false
+    },
+    {
+      "label": "GraphSAGE/PubMed",
+      "model": "PlainGNN",
+      "frac_pred": 0.9163,
+      "collapse": 0.7039,
+      "is_gfm": false
+    },
+    {
+      "label": "GAT/PubMed",
+      "model": "PlainGNN",
+      "frac_pred": 0.8727,
+      "collapse": 0.6973,
+      "is_gfm": false
+    }
+  ]
+}

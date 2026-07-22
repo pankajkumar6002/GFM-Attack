@@ -1,0 +1,235 @@
+{
+  "OpenGraph/cora": {
+    "carrier": "token[1024] spectral",
+    "clean_acc": 0.7478,
+    "rep_norm": 52.343,
+    "n_eval": 500,
+    "detector": "top64-whitened-maha + off-subspace-resid + 5NN",
+    "rows": [
+      {
+        "frac": 0.05,
+        "eps": 2.617,
+        "asr": 0.1229,
+        "auc_submaha": 0.5006,
+        "auc_resid": 0.5029,
+        "auc_knn": 0.5039,
+        "best_auc": 0.5039,
+        "tpr5_submaha": 0.05,
+        "tpr5_resid": 0.052,
+        "tpr5_knn": 0.054,
+        "submaha_std_off": 0.0,
+        "disp_over_repnorm": 0.05
+      },
+      {
+        "frac": 0.1,
+        "eps": 5.234,
+        "asr": 0.2887,
+        "auc_submaha": 0.5028,
+        "auc_resid": 0.5054,
+        "auc_knn": 0.5079,
+        "best_auc": 0.5079,
+        "tpr5_submaha": 0.05,
+        "tpr5_resid": 0.052,
+        "tpr5_knn": 0.056,
+        "submaha_std_off": 0.0,
+        "disp_over_repnorm": 0.1
+      },
+      {
+        "frac": 0.2,
+        "eps": 10.469,
+        "asr": 0.6621,
+        "auc_submaha": 0.5051,
+        "auc_resid": 0.5042,
+        "auc_knn": 0.5123,
+        "best_auc": 0.5123,
+        "tpr5_submaha": 0.05,
+        "tpr5_resid": 0.056,
+        "tpr5_knn": 0.058,
+        "submaha_std_off": -0.0,
+        "disp_over_repnorm": 0.2
+      },
+      {
+        "frac": 0.4,
+        "eps": 20.937,
+        "asr": 0.9581,
+        "auc_submaha": 0.5364,
+        "auc_resid": 0.4934,
+        "auc_knn": 0.5165,
+        "best_auc": 0.5364,
+        "tpr5_submaha": 0.046,
+        "tpr5_resid": 0.052,
+        "tpr5_knn": 0.06,
+        "submaha_std_off": -0.03,
+        "disp_over_repnorm": 0.4
+      },
+      {
+        "frac": 0.8,
+        "eps": 41.874,
+        "asr": 0.9913,
+        "auc_submaha": 0.6436,
+        "auc_resid": 0.6471,
+        "auc_knn": 0.716,
+        "best_auc": 0.716,
+        "tpr5_submaha": 0.022,
+        "tpr5_resid": 0.052,
+        "tpr5_knn": 0.054,
+        "submaha_std_off": -0.08,
+        "disp_over_repnorm": 0.8
+      }
+    ]
+  },
+  "AnyGraph/citeseer": {
+    "carrier": "token[512] joint-SVD",
+    "clean_recall": 0.7928,
+    "rep_norm": 42.057,
+    "n_eval": 212,
+    "detector": "top64-whitened-maha + off-subspace-resid + 5NN",
+    "rows": [
+      {
+        "frac": 0.05,
+        "eps": 2.103,
+        "asr": -0.0013,
+        "auc_submaha": 0.5117,
+        "auc_resid": 0.5173,
+        "auc_knn": 0.5209,
+        "best_auc": 0.5209,
+        "tpr5_submaha": 0.0519,
+        "tpr5_resid": 0.0519,
+        "tpr5_knn": 0.0519,
+        "submaha_std_off": 0.0,
+        "disp_over_repnorm": 0.05
+      },
+      {
+        "frac": 0.1,
+        "eps": 4.206,
+        "asr": -0.0028,
+        "auc_submaha": 0.5161,
+        "auc_resid": 0.5183,
+        "auc_knn": 0.5229,
+        "best_auc": 0.5229,
+        "tpr5_submaha": 0.0519,
+        "tpr5_resid": 0.0519,
+        "tpr5_knn": 0.0519,
+        "submaha_std_off": 0.0,
+        "disp_over_repnorm": 0.1
+      },
+      {
+        "frac": 0.2,
+        "eps": 8.411,
+        "asr": -0.0014,
+        "auc_submaha": 0.5133,
+        "auc_resid": 0.514,
+        "auc_knn": 0.5152,
+        "best_auc": 0.5152,
+        "tpr5_submaha": 0.0519,
+        "tpr5_resid": 0.0519,
+        "tpr5_knn": 0.0519,
+        "submaha_std_off": -0.01,
+        "disp_over_repnorm": 0.2
+      },
+      {
+        "frac": 0.4,
+        "eps": 16.823,
+        "asr": 0.0274,
+        "auc_submaha": 0.5175,
+        "auc_resid": 0.5217,
+        "auc_knn": 0.5169,
+        "best_auc": 0.5217,
+        "tpr5_submaha": 0.0425,
+        "tpr5_resid": 0.0472,
+        "tpr5_knn": 0.0472,
+        "submaha_std_off": -0.02,
+        "disp_over_repnorm": 0.4
+      },
+      {
+        "frac": 0.8,
+        "eps": 33.645,
+        "asr": 0.8354,
+        "auc_submaha": 0.6664,
+        "auc_resid": 0.6465,
+        "auc_knn": 0.6559,
+        "best_auc": 0.6664,
+        "tpr5_submaha": 0.0425,
+        "tpr5_resid": 0.2028,
+        "tpr5_knn": 0.1934,
+        "submaha_std_off": 0.14,
+        "disp_over_repnorm": 0.8
+      }
+    ]
+  },
+  "GraphAny/cora": {
+    "carrier": "channel-logits[3x7=21] (attention held clean)",
+    "clean_acc": 0.799,
+    "rep_norm": null,
+    "n_eval": 500,
+    "detector": "full-cov Mahalanobis (d=21, well-conditioned) + 5NN",
+    "note": "offline from scratch_graphany_cora.pt; ASR matches results/repspace_extra.json to <0.01",
+    "rows": [
+      {
+        "frac": 0.05,
+        "asr": 0.043,
+        "maha_auc": 0.495,
+        "knn_auc": 0.506,
+        "submaha_std_off": -0.0,
+        "disp_over_repnorm": 0.05
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.068,
+        "maha_auc": 0.508,
+        "knn_auc": 0.519,
+        "submaha_std_off": 0.0,
+        "disp_over_repnorm": 0.1
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.124,
+        "maha_auc": 0.58,
+        "knn_auc": 0.568,
+        "submaha_std_off": 0.3,
+        "disp_over_repnorm": 0.2
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.25,
+        "maha_auc": 0.816,
+        "knn_auc": 0.723,
+        "submaha_std_off": 1.3,
+        "disp_over_repnorm": 0.4
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.594,
+        "maha_auc": 0.996,
+        "knn_auc": 0.951,
+        "submaha_std_off": 5.6,
+        "disp_over_repnorm": 0.8
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.979,
+        "maha_auc": 1.0,
+        "knn_auc": 1.0,
+        "submaha_std_off": 23.5,
+        "disp_over_repnorm": 1.6
+      }
+    ]
+  },
+  "_summary": {
+    "question": "Is the rep-space UB attack on- or off-manifold, and is its budget commensurable with the input attack?",
+    "budget_is_fraction_of_rep_norm": "the 'frac'/'disp_over_repnorm' column IS the per-node L2 budget as a fraction of the mean clean representation norm",
+    "collapse_budget_frac": {
+      "OpenGraph": "0.2-0.4",
+      "AnyGraph": "0.8",
+      "GraphAny": "0.8-1.6"
+    },
+    "manifold_at_collapse_best_auc": {
+      "OpenGraph_frac0.4(asr0.96)": 0.536,
+      "OpenGraph_frac0.8(asr0.99)": 0.716,
+      "AnyGraph_frac0.8(asr0.84)": 0.666,
+      "GraphAny_frac0.8(asr0.59)": 0.996,
+      "GraphAny_frac1.6(asr0.98)": 1.0
+    },
+    "verdict": "Rep-space fragility needs a budget of order the representation norm (frac 0.2-1.6), NOT commensurable with the tiny input budget -> reconciles OpenGraph acc 0.75->0.01 vs input tying random. On/off-manifold is dimension-dependent: low-dim GraphAny (d=21) goes OFF-manifold & detectable (AUC->1.0) once effective (Section 5 applies); high-dim spectral tokens OpenGraph (d=1024) & AnyGraph (d=512) stay largely ON-manifold even when effective (best AUC<=0.72), so NOT trivially detectable. Matched-norm random <0.03 everywhere, so direction matters. So 'breaks all six' is a large-budget, input-incommensurable UPPER BOUND, not 'push a point anywhere'."
+  }
+}

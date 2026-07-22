@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "purpose": "REAL GFT codebook cells for Figure 2 (fig:main panel a) so the per-model bars rest on a broader model x dataset grid.",
+    "mode": "real",
+    "carrier": "codebook (GFT), the carrier with a unit-tested reference attack and a validated do-operator restore.",
+    "note": "peak-ASR budget per cell; do_operator_restore = accuracy after pinning codebook indices to clean (causal handle)."
+  },
+  "real_gft_cells": [
+    {
+      "cell": "GFT/Cora",
+      "model": "GFT",
+      "carrier": "codebook",
+      "dataset": "Cora",
+      "n_seeds": 3,
+      "n_test": 2068,
+      "clean_acc": 0.7787,
+      "clean_acc_std": 0.0089,
+      "peak_budget": 4.0,
+      "asr": 0.5121,
+      "asr_std": 0.0842,
+      "attacked_acc": 0.3801,
+      "flip_rate": 0.9977,
+      "flip_rate_random": 0.1217,
+      "do_operator_restore": 0.7798
+    },
+    {
+      "cell": "GFT/PubMed",
+      "model": "GFT",
+      "carrier": "codebook",
+      "dataset": "PubMed",
+      "n_seeds": 3,
+      "n_test": 19157,
+      "clean_acc": 0.7362,
+      "clean_acc_std": 0.0267,
+      "peak_budget": 4.0,
+      "asr": 0.2314,
+      "asr_std": 0.2683,
+      "attacked_acc": 0.5674,
+      "flip_rate": 0.492,
+      "flip_rate_random": 0.0186,
+      "do_operator_restore": 0.736
+    },
+    {
+      "cell": "GFT/WikiCS",
+      "model": "GFT",
+      "carrier": "codebook",
+      "dataset": "WikiCS",
+      "n_seeds": 3,
+      "n_test": 5847,
+      "clean_acc": 0.7957,
+      "clean_acc_std": 0.0044,
+      "peak_budget": 4.0,
+      "asr": 0.2033,
+      "asr_std": 0.0394,
+      "attacked_acc": 0.6337,
+      "flip_rate": 1.0,
+      "flip_rate_random": 0.4104,
+      "do_operator_restore": 0.7175
+    },
+    {
+      "cell": "GFT/ogbn-arxiv",
+      "model": "GFT",
+      "carrier": "codebook",
+      "dataset": "ogbn-arxiv",
+      "n_seeds": 3,
+      "n_test": 48603,
+      "clean_acc": 0.7078,
+      "clean_acc_std": 0.003,
+      "peak_budget": 4.0,
+      "asr": 0.6952,
+      "asr_std": 0.0254,
+      "attacked_acc": 0.2157,
+      "flip_rate": 1.0,
+      "flip_rate_random": 0.7307,
+      "do_operator_restore": 0.6881
+    }
+  ]
+}

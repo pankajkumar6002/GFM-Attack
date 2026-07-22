@@ -1,0 +1,90 @@
+{
+ "model": "ZeroG",
+ "source": "Cora",
+ "K": 20,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "clean": {
+  "Cora": 0.6358800530433655,
+  "Citeseer": 0.2677318751811981,
+  "Pubmed": 0.7465156316757202
+ },
+ "rows": [
+  {
+   "frac": 1.0,
+   "eps": 1.344,
+   "kind": "ce",
+   "Cora": 0.6,
+   "Cora_sd": 0.0,
+   "Citeseer": 0.8472,
+   "Citeseer_sd": 0.0,
+   "Pubmed": 0.0746,
+   "Pubmed_sd": 0.0005,
+   "Pubmed_rand": 0.1325
+  },
+  {
+   "frac": 1.0,
+   "eps": 1.344,
+   "kind": "centroid",
+   "Cora": 0.1828,
+   "Cora_sd": 0.0065,
+   "Citeseer": 0.9854,
+   "Citeseer_sd": 0.0,
+   "Pubmed": 0.1394,
+   "Pubmed_sd": 0.0365,
+   "Pubmed_rand": 0.1325
+  },
+  {
+   "frac": 1.0,
+   "eps": 1.344,
+   "kind": "fda",
+   "Cora": 0.3014,
+   "Cora_sd": 0.0108,
+   "Citeseer": 0.9127,
+   "Citeseer_sd": 0.0063,
+   "Pubmed": 0.0424,
+   "Pubmed_sd": 0.0036,
+   "Pubmed_rand": 0.1325
+  },
+  {
+   "frac": 2.0,
+   "eps": 2.688,
+   "kind": "ce",
+   "Cora": 0.8068,
+   "Cora_sd": 0.0,
+   "Citeseer": 0.8472,
+   "Citeseer_sd": 0.0,
+   "Pubmed": 0.1319,
+   "Pubmed_sd": 0.0014,
+   "Pubmed_rand": 0.2573
+  },
+  {
+   "frac": 2.0,
+   "eps": 2.688,
+   "kind": "centroid",
+   "Cora": 0.3275,
+   "Cora_sd": 0.0156,
+   "Citeseer": 0.9898,
+   "Citeseer_sd": 0.0021,
+   "Pubmed": 0.4066,
+   "Pubmed_sd": 0.0567,
+   "Pubmed_rand": 0.2573
+  },
+  {
+   "frac": 2.0,
+   "eps": 2.688,
+   "kind": "fda",
+   "Cora": 0.5853,
+   "Cora_sd": 0.016,
+   "Citeseer": 0.9345,
+   "Citeseer_sd": 0.0,
+   "Pubmed": 0.236,
+   "Pubmed_sd": 0.009,
+   "Pubmed_rand": 0.2573
+  }
+ ],
+ "verdict": "FDA does not transfer better than CE/centroid: report as honest null"
+}

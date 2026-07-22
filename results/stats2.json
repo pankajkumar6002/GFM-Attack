@@ -1,0 +1,128 @@
+{
+ "item2_three_forms": {
+  "(a) relative ASR (A_clean-A_atk)/A_clean": {
+   "spearman": -0.5283966724507783,
+   "p": 0.003213609087074713,
+   "cell_ci": [
+    -0.8002835374590285,
+    -0.16297610869741294
+   ],
+   "frac_neg": 0.9967,
+   "frac_pos": 0.0032,
+   "n_valid_boot": 10000,
+   "cluster_ci": [
+    -0.7917470166111508,
+    -0.05417896821828597
+   ],
+   "cluster_frac_neg": 0.988,
+   "cluster_frac_pos": 0.012,
+   "cluster_nvalid": 10000
+  },
+  "(b) absolute degradation A_clean-A_atk": {
+   "spearman": -0.028571428571428564,
+   "p": 0.8830344337310125,
+   "cell_ci": [
+    -0.40457234039427675,
+    0.34590826780816114
+   ],
+   "frac_neg": 0.5602,
+   "frac_pos": 0.4391,
+   "n_valid_boot": 10000,
+   "cluster_ci": [
+    -0.3225114854517611,
+    0.31547619047619047
+   ],
+   "cluster_frac_neg": 0.5804,
+   "cluster_frac_pos": 0.4196,
+   "cluster_nvalid": 10000
+  },
+  "(c) attacked accuracy A_atk": {
+   "spearman": 0.6479032095845055,
+   "p": 0.00014469498288184615,
+   "cell_ci": [
+    0.31517562016932155,
+    0.8580709750932415
+   ],
+   "frac_neg": 0.0001,
+   "frac_pos": 0.9999,
+   "n_valid_boot": 10000,
+   "cluster_ci": [
+    0.04530824461500371,
+    0.8559760449332205
+   ],
+   "cluster_frac_neg": 0.0129,
+   "cluster_frac_pos": 0.9871,
+   "cluster_nvalid": 10000
+  }
+ },
+ "item5_within_model": {
+  "AnyGraph": {
+   "n": 6,
+   "spearman": -0.5428571428571429,
+   "p": 0.26570262390670557,
+   "ci": [
+    -1.0,
+    0.6363636363636362
+   ]
+  },
+  "GFT": {
+   "n": 4,
+   "spearman": 0.19999999999999998,
+   "p": 0.8,
+   "ci": [
+    -1.0,
+    0.7777777777777779
+   ]
+  },
+  "GraphAny": {
+   "n": 9,
+   "spearman": -0.33333333333333337,
+   "p": 0.38071318167686347,
+   "ci": [
+    -0.894736842105263,
+    0.5789473684210527
+   ]
+  },
+  "OFA": {
+   "n": 2,
+   "spearman": -0.9999999999999999,
+   "p": NaN,
+   "ci": null
+  },
+  "OpenGraph": {
+   "n": 3,
+   "spearman": -1.0,
+   "p": 0.0,
+   "ci": null
+  },
+  "ZeroG": {
+   "n": 5,
+   "spearman": -0.7071067811865475,
+   "p": 0.18169011381620928,
+   "ci": null
+  }
+ },
+ "item5_within_negative_count": 5,
+ "item5_partial": {
+  "global_kappa": {
+   "partial": -0.5979405436359563,
+   "asr_head": -0.5283966724507783,
+   "asr_kappa": 0.6498785242478731,
+   "head_kappa": -0.1187192118226601
+  },
+  "within_model_rank_kappa": {
+   "partial": -0.5019412958648799,
+   "asr_kappa": 0.3981147423038529
+  },
+  "pooled_within_model_demeaned": {
+   "spearman": -0.22490769255336077,
+   "p": 0.2407990736528639
+  }
+ },
+ "pooled_spearman_relative": {
+  "spearman": -0.5283966724507783,
+  "p": 0.003213609087074713
+ },
+ "n_cells": 29,
+ "n_models": 6
+}

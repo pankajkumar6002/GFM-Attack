@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "purpose": "REAL GFT cells for the decoder-Lipschitz collapse law (fig:predobs), to grow the GFM count beyond the two cells (OpenGraph/cora, GraphAny/cora).",
+    "frac_pred": "margin / (L * rep_norm), L = mean per-node decoder-Jacobian spectral norm (matches scripts/lipschitz_offline.py::gft)",
+    "collapse": "smallest rep-space budget frac (of mean rep norm) with ASR>=0.5 on the real decoder (matches scripts/fragility2_gft.py::collapse_threshold)"
+  },
+  "cells": [
+    {
+      "label": "GFT/arxiv",
+      "model": "GFT",
+      "dataset": "arxiv",
+      "is_gfm": true,
+      "L": 7.6818,
+      "margin": 0.3222,
+      "rep_norm": 0.7215,
+      "frac_pred": 0.0581,
+      "collapse": 0.5785,
+      "clean_acc": 0.7107,
+      "n_test": 48603,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0681,
+          0.132,
+          0.2449,
+          0.4084,
+          0.6137,
+          0.8342
+        ]
+      }
+    }
+  ]
+}

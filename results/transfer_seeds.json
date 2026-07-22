@@ -1,0 +1,247 @@
+{
+  "meta": {
+    "task": "review3 item 3 -- seeded budget-matched cross-domain transfer (Table 2)",
+    "model": "ZeroG",
+    "source": "Cora",
+    "domains": [
+      "Cora",
+      "Citeseer",
+      "Pubmed"
+    ],
+    "clean_acc": {
+      "Cora": 0.6359,
+      "Citeseer": 0.2677,
+      "Pubmed": 0.7465
+    },
+    "k_phi": 16,
+    "steps": 300,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "note": "seed varies the universal-vector INIT (random start); mean/pstd over seeds. generic = delta free in full 768-dim; phi_targeted = delta in top-16 shared subspace. Same real ZeroG cosine decoder as baseline_e2e_vs_phi.py."
+  },
+  "results": {
+    "eps_1.3401": {
+      "frac": 1.0,
+      "eps": 1.3401,
+      "generic": {
+        "Cora": {
+          "mean": 0.563,
+          "std": 0.0004,
+          "n": 3,
+          "raw": [
+            0.5627,
+            0.5635,
+            0.5627
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.3435,
+          "std": 0.0,
+          "n": 3,
+          "raw": [
+            0.3435,
+            0.3435,
+            0.3435
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.0217,
+          "std": 0.0003,
+          "n": 3,
+          "raw": [
+            0.022,
+            0.0212,
+            0.0218
+          ]
+        }
+      },
+      "phi_targeted": {
+        "Cora": {
+          "mean": 0.3313,
+          "std": 0.0042,
+          "n": 3,
+          "raw": [
+            0.3255,
+            0.3331,
+            0.3354
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.3411,
+          "std": 0.0007,
+          "n": 3,
+          "raw": [
+            0.3406,
+            0.3406,
+            0.3421
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.0798,
+          "std": 0.0003,
+          "n": 3,
+          "raw": [
+            0.0794,
+            0.0801,
+            0.08
+          ]
+        }
+      },
+      "random_control": {
+        "Cora": {
+          "mean": -0.0025,
+          "std": 0.0174,
+          "n": 3,
+          "raw": [
+            0.0137,
+            -0.0266,
+            0.0053
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.0791,
+          "std": 0.1431,
+          "n": 3,
+          "raw": [
+            0.2751,
+            0.0247,
+            -0.0626
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.0236,
+          "std": 0.0278,
+          "n": 3,
+          "raw": [
+            -0.005,
+            0.0613,
+            0.0145
+          ]
+        }
+      },
+      "pubmed_shared_minus_generic": {
+        "mean": 0.0582,
+        "paired_diff_mean": 0.0582,
+        "paired_diff_std": 0.0006,
+        "paired_diff_raw": [
+          0.0574,
+          0.0589,
+          0.0582
+        ]
+      }
+    },
+    "eps_2.6801": {
+      "frac": 2.0,
+      "eps": 2.6801,
+      "generic": {
+        "Cora": {
+          "mean": 0.7638,
+          "std": 0.0022,
+          "n": 3,
+          "raw": [
+            0.7635,
+            0.7665,
+            0.7612
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.3435,
+          "std": 0.0,
+          "n": 3,
+          "raw": [
+            0.3435,
+            0.3435,
+            0.3435
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.0646,
+          "std": 0.0035,
+          "n": 3,
+          "raw": [
+            0.0686,
+            0.0652,
+            0.0601
+          ]
+        }
+      },
+      "phi_targeted": {
+        "Cora": {
+          "mean": 0.5234,
+          "std": 0.0018,
+          "n": 3,
+          "raw": [
+            0.5247,
+            0.5209,
+            0.5247
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.3435,
+          "std": 0.0,
+          "n": 3,
+          "raw": [
+            0.3435,
+            0.3435,
+            0.3435
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.2245,
+          "std": 0.0023,
+          "n": 3,
+          "raw": [
+            0.2213,
+            0.2262,
+            0.226
+          ]
+        }
+      },
+      "random_control": {
+        "Cora": {
+          "mean": 0.0322,
+          "std": 0.0529,
+          "n": 3,
+          "raw": [
+            0.0373,
+            -0.035,
+            0.0943
+          ]
+        },
+        "Citeseer": {
+          "mean": 0.2382,
+          "std": 0.0576,
+          "n": 3,
+          "raw": [
+            0.3173,
+            0.182,
+            0.2154
+          ]
+        },
+        "Pubmed": {
+          "mean": 0.0705,
+          "std": 0.0466,
+          "n": 3,
+          "raw": [
+            0.0462,
+            0.1357,
+            0.0297
+          ]
+        }
+      },
+      "pubmed_shared_minus_generic": {
+        "mean": 0.1599,
+        "paired_diff_mean": 0.1599,
+        "paired_diff_std": 0.0055,
+        "paired_diff_raw": [
+          0.1527,
+          0.161,
+          0.1659
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+# Core (attack kernel + causal harness) — sufficient to run tests/
+torch>=2.2
+torch-geometric>=2.5
+numpy
+scipy
+pyyaml
+
+# Evaluation / datasets (Phase 0+)
+ogb              # ogbn-arxiv, products
+# datasets, networkx as needed
+
+# Baselines (Phase 5)
+# deeprobust     # Nettack, Metattack, PGD  (github.com/DSE-MSU/DeepRobust)
+# grb            # node-injection: TDGIA, etc. (github.com/THUDM/grb)
+
+# Per-model, installed on demand when wiring each GFM in Phase 0:
+# transformers, sentence-transformers   # OFA, ZeroG, UniGraph text encoders
+# each target GFM is used from its own cloned repo (see configs/models.yaml)

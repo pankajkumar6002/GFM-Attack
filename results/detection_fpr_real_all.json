@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "purpose": "clean hold-out FPR for the alignment-layer density detectors, REAL models",
+    "mode": "real"
+  },
+  "graphany": {
+    "clean_acc": 0.794,
+    "asr": 0.3766,
+    "eff_dim": 5.3,
+    "n_total": 1000,
+    "n_success": 301,
+    "auc_test_mean": 0.9998,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.0133,
+        "realized_fpr_std": 0.0041,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0467,
+        "realized_fpr_std": 0.0119,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.0897,
+        "realized_fpr_std": 0.017,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      }
+    }
+  },
+  "gft": {
+    "clean_acc": 0.7892,
+    "asr": 0.5509,
+    "eff_dim": 3.41,
+    "n_total": 2068,
+    "n_success": 1049,
+    "auc_test_mean": 1.0,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.0088,
+        "realized_fpr_std": 0.0031,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0498,
+        "realized_fpr_std": 0.0101,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.0969,
+        "realized_fpr_std": 0.0142,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      }
+    }
+  },
+  "zerog": {
+    "clean_acc": 0.4705,
+    "asr": 0.6732,
+    "eff_dim": 72.53,
+    "n_total": 2068,
+    "n_success": 655,
+    "auc_test_mean": 0.6261,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.0082,
+        "realized_fpr_std": 0.004,
+        "tpr_mean": 0.0123,
+        "tpr_std": 0.0065
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0468,
+        "realized_fpr_std": 0.01,
+        "tpr_mean": 0.0688,
+        "tpr_std": 0.014
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.1016,
+        "realized_fpr_std": 0.0085,
+        "tpr_mean": 0.1496,
+        "tpr_std": 0.0176
+      }
+    }
+  }
+}

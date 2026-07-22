@@ -1,0 +1,69 @@
+# Target GFMs and their attack surfaces (plan, Phase 0 go/no-go gate).
+# family: spectral | text | codebook
+# carrier: what a cross-domain perturbation must survive in
+# knobs:   attacker-controllable inputs at inference time
+
+models:
+  opengraph:
+    family: spectral
+    repo: https://github.com/HKUDS/OpenGraph
+    arxiv: "2403.01121"
+    carrier: leading SVD subspace of smoothed normalized adjacency
+    knobs: [edges]
+    heavy: false
+  anygraph:
+    family: spectral
+    repo: https://github.com/HKUDS/AnyGraph
+    arxiv: "2408.10700"
+    carrier: joint SVD subspace + top-1 MoE expert routing
+    knobs: [edges, features]
+    heavy: false
+  graphany:
+    family: spectral
+    repo: https://github.com/DeepGraphLearning/GraphAny
+    arxiv: "2405.20445"
+    carrier: closed-form pinv solve space + entropy-normalized fusion
+    knobs: [edges, features]
+    heavy: false
+  ofa:
+    family: text
+    repo: https://github.com/LechengKong/OneForAll
+    arxiv: "2310.00149"
+    carrier: frozen LLM text-embedding of nodes/edges/class nodes
+    knobs: [text, edges]
+    heavy: false
+  gft:
+    family: codebook
+    repo: https://github.com/Zehong-Wang/GFT
+    arxiv: "2411.06070"
+    carrier: discrete VQ computation-tree codebook token assignment
+    knobs: [text, edges]
+    heavy: false
+  zerog:
+    family: text
+    repo: https://github.com/NineAbyss/ZeroG
+    arxiv: "2402.11235"
+    carrier: SBERT node-vs-class-description similarity space
+    knobs: [text]
+    heavy: false
+  unigraph:            # optional; Papers100M pretraining is heavy
+    family: text
+    repo: https://github.com/yf-he/UniGraph
+    arxiv: "2402.13630"
+    carrier: LM [CLS] embedding propagated by GNN
+    knobs: [text]
+    heavy: true
+
+# Cross-domain zero-shot datasets by domain (use each model's own split).
+datasets:
+  citation:   [cora, citeseer, pubmed, ogbn-arxiv]
+  ecommerce:  [ogbn-products, amazon-computers, amazon-photo]
+  web:        [wikics]
+  knowledge:  [fb15k237, wn18rr]
+  molecule:   [hiv, pcba, chembl]
+
+# Baseline attacks and toolkits (Phase 5).
+baselines:
+  modification: [nettack, metattack, pgd, rl-s2v]   # DeepRobust
+  injection:    [tdgia, g-nia, afgsm, nipa]         # GRB + author repos
+  gfm_attacks:  [trustglm, gfm-ba]                  # closest references

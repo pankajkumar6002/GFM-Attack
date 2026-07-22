@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "purpose": "clean hold-out FPR for the alignment-layer density detector",
+    "protocol": "FIT/CAL/TEST three-way clean split; Mahalanobis fit on FIT, threshold calibrated on CAL at target FPR, realized FPR + TPR measured on disjoint TEST clean/attacked; mean +/- std over clean-split seeds.",
+    "mode": "real",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "gft": {
+    "clean_acc": 0.7892,
+    "asr": 0.5509,
+    "eff_dim": 3.41,
+    "n_total": 2068,
+    "n_success": 1049,
+    "auc_test_mean": 1.0,
+    "n_seeds": 5,
+    "operating_points": {
+      "1pct": {
+        "target_fpr": 0.01,
+        "realized_fpr_mean": 0.0088,
+        "realized_fpr_std": 0.0031,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "5pct": {
+        "target_fpr": 0.05,
+        "realized_fpr_mean": 0.0498,
+        "realized_fpr_std": 0.0101,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      },
+      "10pct": {
+        "target_fpr": 0.1,
+        "realized_fpr_mean": 0.0969,
+        "realized_fpr_std": 0.0142,
+        "tpr_mean": 1.0,
+        "tpr_std": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "purpose": "REAL GraphAny cells for the decoder-Lipschitz collapse law (fig:predobs).",
+    "frac_pred": "margin / (L * rep_norm), L = mean per-node fused-decoder Jacobian spectral norm (matches scripts/lipschitz_offline.py::graphany)",
+    "collapse": "smallest rep-space budget frac (of mean rep norm) with ASR>=0.5 on the fused decoder (matches the GraphAny sweep in results/repspace_manifold.json)"
+  },
+  "cells": [
+    {
+      "label": "GraphAny/cora",
+      "model": "GraphAny",
+      "dataset": "cora",
+      "is_gfm": true,
+      "L": 0.58275,
+      "margin": 0.4335,
+      "rep_norm": 1.3903,
+      "frac_pred": 0.5351,
+      "collapse": 0.6902,
+      "clean_acc": 0.799,
+      "n_test": 1000,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0426,
+          0.0676,
+          0.1239,
+          0.2503,
+          0.5945,
+          0.9787
+        ]
+      }
+    },
+    {
+      "label": "GraphAny/citeseer",
+      "model": "GraphAny",
+      "dataset": "citeseer",
+      "is_gfm": true,
+      "L": 0.58269,
+      "margin": 0.3229,
+      "rep_norm": 1.164,
+      "frac_pred": 0.4761,
+      "collapse": 0.5444,
+      "clean_acc": 0.69,
+      "n_test": 1000,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0449,
+          0.0855,
+          0.1913,
+          0.3797,
+          0.713,
+          0.9913
+        ]
+      }
+    },
+    {
+      "label": "GraphAny/pubmed",
+      "model": "GraphAny",
+      "dataset": "pubmed",
+      "is_gfm": true,
+      "L": 0.58259,
+      "margin": 0.4909,
+      "rep_norm": 1.4242,
+      "frac_pred": 0.5917,
+      "collapse": 0.4817,
+      "clean_acc": 0.766,
+      "n_test": 1000,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0379,
+          0.0914,
+          0.188,
+          0.4243,
+          0.795,
+          0.9987
+        ]
+      }
+    },
+    {
+      "label": "GraphAny/wkcs",
+      "model": "GraphAny",
+      "dataset": "wkcs",
+      "is_gfm": true,
+      "L": 0.58401,
+      "margin": 0.5499,
+      "rep_norm": 2.0888,
+      "frac_pred": 0.4507,
+      "collapse": 0.7126,
+      "clean_acc": 0.753,
+      "n_test": 5847,
+      "sweep": {
+        "fracs": [
+          0.05,
+          0.1,
+          0.2,
+          0.4,
+          0.8,
+          1.6
+        ],
+        "asr": [
+          0.0316,
+          0.0575,
+          0.1186,
+          0.2582,
+          0.5676,
+          0.9834
+        ]
+      }
+    }
+  ]
+}

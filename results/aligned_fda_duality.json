@@ -1,0 +1,66 @@
+{
+ "model": "GraphAny",
+ "carrier": "dist[20]",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "merged": [
+  {
+   "budget": 1.0,
+   "ce": {
+    "asr": 0.1477,
+    "auc2s_global": 0.9959,
+    "auc_classcond": 0.9959
+   },
+   "fda": {
+    "asr": 0.0136,
+    "auc2s_global": 0.7389,
+    "auc_classcond": 0.011
+   },
+   "ce_adaptive_best": {
+    "asr": 0.0721,
+    "auc2s_global": 0.511,
+    "auc_classcond": 0.3077
+   }
+  },
+  {
+   "budget": 2.0,
+   "ce": {
+    "asr": 0.3846,
+    "auc2s_global": 1.0,
+    "auc_classcond": 1.0
+   },
+   "fda": {
+    "asr": 0.0153,
+    "auc2s_global": 0.7456,
+    "auc_classcond": 0.0
+   },
+   "ce_adaptive_best": {
+    "asr": 0.1163,
+    "auc2s_global": 0.5407,
+    "auc_classcond": 0.4006
+   }
+  },
+  {
+   "budget": 3.0,
+   "ce": {
+    "asr": 0.4517,
+    "auc2s_global": 1.0,
+    "auc_classcond": 1.0
+   },
+   "fda": {
+    "asr": 0.0153,
+    "auc2s_global": 0.7456,
+    "auc_classcond": 0.0
+   },
+   "ce_adaptive_best": {
+    "asr": 0.1197,
+    "auc2s_global": 0.5465,
+    "auc_classcond": 0.4039
+   }
+  }
+ ],
+ "verdict": "FDA does not give a better evasion frontier: honest null"
+}

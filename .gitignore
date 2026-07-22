@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# data, checkpoints, cloned model repos, exported bundles, caches
+data/
+checkpoints/
+third_party/
+results/bundles/
+results/*.pt
+results/*.npz
+*.ckpt
+.cache/
+
+# generated tables
+tables/
+
+.DS_Store
+
+# large local artifacts
+scratch/
+scratch_*.pt
+logs/

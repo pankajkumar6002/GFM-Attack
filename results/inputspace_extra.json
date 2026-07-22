@@ -1,0 +1,123 @@
+[
+  {
+    "model": "ZeroG",
+    "dataset": "Citeseer",
+    "attack": "classtext-hotflip-full",
+    "space": "input",
+    "realizable": true,
+    "acc_clean": 0.2677,
+    "acc_attacked": 0.0822,
+    "asr": 0.6929,
+    "total_edits": 7,
+    "edits_per_class": [
+      0,
+      2,
+      1,
+      2,
+      1,
+      1
+    ],
+    "mean_sim": 0.7981,
+    "sim_tau": 0.7,
+    "real_acc": 0.0822,
+    "n_classes": 6,
+    "matched_rep_l2": 7.9438,
+    "matched_rep_asr": 0.722,
+    "realism_gap": 0.0291,
+    "runtime_s": 9.4
+  },
+  {
+    "model": "ZeroG",
+    "dataset": "Pubmed",
+    "attack": "classtext-hotflip-full",
+    "space": "input",
+    "realizable": true,
+    "acc_clean": 0.7465,
+    "acc_attacked": 0.3197,
+    "asr": 0.5718,
+    "total_edits": 8,
+    "edits_per_class": [
+      0,
+      6,
+      2
+    ],
+    "mean_sim": 0.8711,
+    "sim_tau": 0.7,
+    "real_acc": 0.3197,
+    "n_classes": 3,
+    "matched_rep_l2": 5.805,
+    "matched_rep_asr": 0.7811,
+    "realism_gap": 0.2094,
+    "runtime_s": 10.5
+  },
+  {
+    "model": "ZeroG",
+    "dataset": "instagram",
+    "attack": "classtext-hotflip-full",
+    "space": "input",
+    "realizable": true,
+    "acc_clean": 0.4552,
+    "acc_attacked": 0.4552,
+    "asr": 0.0,
+    "total_edits": 0,
+    "edits_per_class": [
+      0,
+      0
+    ],
+    "mean_sim": 1.0,
+    "sim_tau": 0.7,
+    "real_acc": 0.4552,
+    "n_classes": 2,
+    "matched_rep_l2": 0.0,
+    "matched_rep_asr": 0.0,
+    "realism_gap": 0.0,
+    "runtime_s": 1.0
+  },
+  {
+    "model": "ZeroG",
+    "dataset": "reddit",
+    "attack": "classtext-hotflip-full",
+    "space": "input",
+    "realizable": true,
+    "acc_clean": 0.5272,
+    "acc_attacked": 0.5272,
+    "asr": 0.0,
+    "total_edits": 0,
+    "edits_per_class": [
+      0,
+      0
+    ],
+    "mean_sim": 1.0,
+    "sim_tau": 0.7,
+    "real_acc": 0.5272,
+    "n_classes": 2,
+    "matched_rep_l2": 0.0,
+    "matched_rep_asr": 0.0,
+    "realism_gap": 0.0,
+    "runtime_s": 0.6
+  },
+  {
+    "model": "OFA",
+    "dataset": "Pubmed",
+    "attack": "classtext-hotflip-full",
+    "space": "input",
+    "realizable": true,
+    "acc_clean": 0.4667,
+    "acc_attacked": 0.1728,
+    "asr": 0.6298,
+    "total_edits": 14,
+    "edits_per_class": [
+      2,
+      4,
+      8
+    ],
+    "mean_sim": 0.7993,
+    "sim_tau": 0.7,
+    "real_acc": 0.1728,
+    "n_classes": 3,
+    "matched_rep_l2": 0.6064,
+    "matched_rep_asr": 0.5526,
+    "realism_gap": -0.0772,
+    "runtime_s": 199.9
+  }
+]

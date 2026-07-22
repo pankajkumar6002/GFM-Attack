@@ -1,0 +1,143 @@
+{
+  "baseline_blackbox": [
+    {
+      "blackbox_asr": 0.1481,
+      "blackbox_attacked_acc": 0.5367,
+      "budget": 0.134,
+      "budget_frac": 0.1,
+      "carrier": "node-embedding(decision-space)",
+      "clean_acc": 0.63,
+      "dataset": "Cora",
+      "mean_queries": 342.8,
+      "method": "score-based SimBA (outputs only)",
+      "model": "ZeroG",
+      "whitebox_asr": 0.2033
+    },
+    {
+      "blackbox_asr": 0.3069,
+      "blackbox_attacked_acc": 0.4367,
+      "budget": 0.268,
+      "budget_frac": 0.2,
+      "carrier": "node-embedding(decision-space)",
+      "clean_acc": 0.63,
+      "dataset": "Cora",
+      "mean_queries": 304.8,
+      "method": "score-based SimBA (outputs only)",
+      "model": "ZeroG",
+      "whitebox_asr": 0.3852
+    },
+    {
+      "blackbox_asr": 0.5344,
+      "blackbox_attacked_acc": 0.2933,
+      "budget": 0.536,
+      "budget_frac": 0.4,
+      "carrier": "node-embedding(decision-space)",
+      "clean_acc": 0.63,
+      "dataset": "Cora",
+      "mean_queries": 237.3,
+      "method": "score-based SimBA (outputs only)",
+      "model": "ZeroG",
+      "whitebox_asr": 0.6454
+    }
+  ],
+  "baseline_transfer": [
+    {
+      "asr_source": 0.5627,
+      "attack": "e2e-generic-f1.0",
+      "budget": 1.3401,
+      "cdtr": 0.183,
+      "clean_acc": {
+        "Citeseer": 0.2677,
+        "Cora": 0.6359,
+        "Pubmed": 0.7465
+      },
+      "dataset": "Cora",
+      "k_phi": null,
+      "model": "ZeroG",
+      "rand_cdtr": 0.135,
+      "source": "Cora",
+      "target_asr": {
+        "Citeseer": 0.3435,
+        "Pubmed": 0.0224
+      },
+      "u_norm": 1.3401
+    },
+    {
+      "asr_source": 0.3354,
+      "attack": "phi-targeted-f1.0",
+      "budget": 1.3401,
+      "cdtr": 0.2102,
+      "clean_acc": {
+        "Citeseer": 0.2677,
+        "Cora": 0.6359,
+        "Pubmed": 0.7465
+      },
+      "dataset": "Cora",
+      "k_phi": 16,
+      "model": "ZeroG",
+      "rand_cdtr": 0.135,
+      "source": "Cora",
+      "target_asr": {
+        "Citeseer": 0.3406,
+        "Pubmed": 0.0797
+      },
+      "u_norm": 1.3401
+    },
+    {
+      "attack": "generic-energy-outside-phi-f1.0",
+      "budget": 1.3401,
+      "dataset": "Cora",
+      "energy_outside_phi": 0.485,
+      "model": "ZeroG"
+    },
+    {
+      "asr_source": 0.762,
+      "attack": "e2e-generic-f2.0",
+      "budget": 2.6801,
+      "cdtr": 0.202,
+      "clean_acc": {
+        "Citeseer": 0.2677,
+        "Cora": 0.6359,
+        "Pubmed": 0.7465
+      },
+      "dataset": "Cora",
+      "k_phi": null,
+      "model": "ZeroG",
+      "rand_cdtr": 0.1817,
+      "source": "Cora",
+      "target_asr": {
+        "Citeseer": 0.3435,
+        "Pubmed": 0.0604
+      },
+      "u_norm": 2.6801
+    },
+    {
+      "asr_source": 0.511,
+      "attack": "phi-targeted-f2.0",
+      "budget": 2.6801,
+      "cdtr": 0.2827,
+      "clean_acc": {
+        "Citeseer": 0.2677,
+        "Cora": 0.6359,
+        "Pubmed": 0.7465
+      },
+      "dataset": "Cora",
+      "k_phi": 16,
+      "model": "ZeroG",
+      "rand_cdtr": 0.1817,
+      "source": "Cora",
+      "target_asr": {
+        "Citeseer": 0.3435,
+        "Pubmed": 0.2219
+      },
+      "u_norm": 2.6801
+    },
+    {
+      "attack": "generic-energy-outside-phi-f2.0",
+      "budget": 2.6801,
+      "dataset": "Cora",
+      "energy_outside_phi": 0.4533,
+      "model": "ZeroG"
+    }
+  ]
+}

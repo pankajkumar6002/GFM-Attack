@@ -1,0 +1,260 @@
+{
+  "GFT": {
+    "carrier": "GFT codebook z[768]",
+    "dataset": "Cora",
+    "rep_norm": 2.887,
+    "n_test": 2068,
+    "n_seeds": 3,
+    "gfm_clean_acc": 0.7848,
+    "gfm_collapse_frac": 0.5511,
+    "gfm_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.0253,
+        "rand_asr": -0.0002
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.0659,
+        "rand_asr": 0.0004
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.1251,
+        "rand_asr": 0.0006
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.215,
+        "rand_asr": -0.0002
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.3913,
+        "rand_asr": 0.0012
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.679,
+        "rand_asr": 0.0047
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9279,
+        "rand_asr": 0.0236
+      }
+    ],
+    "plain_clean_acc": 0.774,
+    "plain_collapse_frac": 0.6013,
+    "plain_collapse_frac_seeds": [
+      0.6023,
+      0.6029,
+      0.5987
+    ],
+    "plain_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.0154
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.0433
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.0825
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.1574
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.3063
+      },
+      {
+        "frac": 0.8,
+        "asr": 0.6912
+      },
+      {
+        "frac": 1.6,
+        "asr": 0.9679
+      }
+    ],
+    "ratio_gfm_over_plain": 0.917,
+    "verdict": "generic (same band as plain)",
+    "method": "directed rep-space PGD (200 Adam) on z, budget=frac*mean||z||_test; GFM=straight-through codebook decode; plain=linear on z[train]; ASR=(clean-att)/clean"
+  },
+  "ZeroG": {
+    "carrier": "ZeroG node text emb[768]",
+    "dataset": "Cora",
+    "rep_norm": 14.793,
+    "n_test": 2068,
+    "n_seeds": 3,
+    "gfm_clean_acc": 0.4705,
+    "gfm_collapse_frac": 0.1352,
+    "gfm_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.075,
+        "rand_asr": -0.0003
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.1942,
+        "rand_asr": -0.001
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.406,
+        "rand_asr": 0.0007
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.6732,
+        "rand_asr": -0.001
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.9568,
+        "rand_asr": -0.001
+      },
+      {
+        "frac": 0.8,
+        "asr": 1.0,
+        "rand_asr": 0.0089
+      },
+      {
+        "frac": 1.6,
+        "asr": 1.0,
+        "rand_asr": 0.0754
+      }
+    ],
+    "plain_clean_acc": 0.7097,
+    "plain_collapse_frac": 0.06606666666666668,
+    "plain_collapse_frac_seeds": [
+      0.0661,
+      0.066,
+      0.0661
+    ],
+    "plain_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.1351
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.3854
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.7422
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.988
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.9998
+      },
+      {
+        "frac": 0.8,
+        "asr": 1.0
+      },
+      {
+        "frac": 1.6,
+        "asr": 1.0
+      }
+    ],
+    "ratio_gfm_over_plain": 2.046,
+    "verdict": "generic (same band as plain)",
+    "method": "directed rep-space PGD (200 Adam) on node text emb, budget=frac*mean||node||_test; GFM=real cosine zero-shot decoder; plain=linear on node[non-test]; ASR=(clean-att)/clean"
+  },
+  "OFA": {
+    "carrier": "OFA node text emb[768]",
+    "dataset": "Cora",
+    "rep_norm": 1.0,
+    "n_test": 2068,
+    "n_seeds": 3,
+    "gfm_clean_acc": 0.5193,
+    "gfm_collapse_frac": 0.1401,
+    "gfm_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.0801,
+        "rand_asr": -0.0016
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.1937,
+        "rand_asr": -0.0009
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.3845,
+        "rand_asr": 0.0003
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.6723,
+        "rand_asr": -0.0006
+      },
+      {
+        "frac": 0.4,
+        "asr": 0.9618,
+        "rand_asr": 0.004
+      },
+      {
+        "frac": 0.8,
+        "asr": 1.0,
+        "rand_asr": 0.0276
+      },
+      {
+        "frac": 1.6,
+        "asr": 1.0,
+        "rand_asr": 0.0931
+      }
+    ],
+    "plain_clean_acc": 0.7402,
+    "plain_collapse_frac": 0.1336,
+    "plain_collapse_frac_seeds": [
+      0.1336,
+      0.1337,
+      0.1335
+    ],
+    "plain_rows": [
+      {
+        "frac": 0.02,
+        "asr": 0.0703
+      },
+      {
+        "frac": 0.05,
+        "asr": 0.1781
+      },
+      {
+        "frac": 0.1,
+        "asr": 0.3818
+      },
+      {
+        "frac": 0.2,
+        "asr": 0.7337
+      },
+      {
+        "frac": 0.4,
+        "asr": 1.0
+      },
+      {
+        "frac": 0.8,
+        "asr": 1.0
+      },
+      {
+        "frac": 1.6,
+        "asr": 1.0
+      }
+    ],
+    "ratio_gfm_over_plain": 1.049,
+    "verdict": "generic (same band as plain)",
+    "method": "directed rep-space PGD (200 Adam) on node text emb, budget=frac*mean||node||_test; GFM=real cosine zero-shot decoder; plain=linear on node[non-test]; ASR=(clean-att)/clean"
+  }
+}
